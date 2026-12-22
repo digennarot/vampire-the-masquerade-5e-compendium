@@ -10,6 +10,11 @@ const manifest = JSON.parse(fs.readFileSync("module.json", "utf8"));
 // Opening a LevelDB rewrites its files, so read a copy.
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "packs-"));
 const problems = [];
+if (!manifest.download.includes(`/${manifest.version}/`)) problems.push(`module.json: download link is not for version ${manifest.version}`);
+
+const DISCIPLINES = { "Blood Sorcery": "sorcery", "Thin-Blood Alchemy": "alchemy" };
+// Their text gives a pool that only applies in some situations, so none is set.
+const SITUATIONAL_POOL = ["Enduring Beasts", "Impostor's Guise"];
 const ids = new Map();
 let count = 0;
 
@@ -42,14 +47,26 @@ for (const pack of manifest.packs) {
     const dots = item.name.match(/•/g)?.length;
     if (dots && dots !== s.points) bad(`${dots} dots in the name, ${s.points} points`);
 
+    if (item.name.startsWith("Blood Potency") && item.type !== "feature") bad(`type is ${item.type}, adding it would replace the Resonance`);
+
     if (item.type === "power") {
       const level = folders.get(item.folder);
       const discipline = folders.get(level?.folder);
       if (level?.name !== `Level ${s.level}`) bad(`level ${s.level} in folder ${level?.name}`);
-      if ((discipline?.name === "Rituals") !== (s.discipline === "rituals")) bad(`${s.discipline} in folder ${discipline?.name}`);
-      const cost = text.match(/Cost\s*:\s*(One|Two) Rouse Checks?/i)?.[1].toLowerCase();
-      if (cost && s.cost !== { one: 1, two: 2 }[cost]) bad(`text says ${cost} Rouse Check(s), cost is ${s.cost}`);
-      if (s.discipline === "rituals" && !Object.keys(s.dicepool ?? {}).length) bad("ritual without a dice pool");
+      if (s.discipline !== (DISCIPLINES[discipline?.name] ?? discipline?.name.toLowerCase())) bad(`${s.discipline} in folder ${discipline?.name}`);
+
+      const cost = text.match(/Cost\s*:\s*(One|Two|Free(?! or)|No additional)/i)?.[1].toLowerCase();
+      const expected = { one: 1, two: 2 }[cost] ?? 0;
+      if (cost && (s.cost ?? 0) !== expected) bad(`text says cost "${cost}", cost is ${s.cost}`);
+
+      const pool = Object.values(s.dicepool ?? {}).map(d => d.path);
+      if (s.discipline === "rituals") {
+        if (!/^attributes\.(intelligence|resolve),disciplines\.sorcery$/.test(pool.join())) bad(`wrong ritual pool: ${pool}`);
+      } else {
+        const own = text.match(/Dice Pools?\s*:([^■]*)/i)?.[1].split(/\bvs\b/i)[0].toLowerCase().replace(/[^a-z]/g, "");
+        if (own && !pool.length && !SITUATIONAL_POOL.includes(item.name)) bad("text gives a dice pool, none is set");
+        for (const p of pool) if (!own?.includes(p.split(".")[1])) bad(`${p} is not in the text's dice pool`);
+      }
     }
   }
 }
