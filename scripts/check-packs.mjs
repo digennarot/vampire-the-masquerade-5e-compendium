@@ -14,6 +14,11 @@ if (!manifest.download.includes(`/${manifest.version}/`)) problems.push(`module.
 for (const file of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
   if (!fs.existsSync(file)) problems.push(`module.json: missing file ${file}`);
 }
+for (const css of manifest.styles.filter(f => fs.existsSync(f))) {
+  for (const [, url] of fs.readFileSync(css, "utf8").matchAll(/url\("([^"]+)"\)/g)) {
+    if (!fs.existsSync(path.join(path.dirname(css), url))) problems.push(`${css}: missing file ${url}`);
+  }
+}
 
 const DISCIPLINES = { "Blood Sorcery": "sorcery", "Thin-Blood Alchemy": "alchemy" };
 // Their text gives a pool that only applies in some situations, so none is set.

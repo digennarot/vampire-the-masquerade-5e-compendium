@@ -182,6 +182,42 @@
   box-shadow: 0 0 6px var(--vtm-red-glow);
 }
 
+/* Sidebar icons in the style of the item icons. A tab not listed here keeps its wod5e icon. */
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="stats"] .navicon > * { content: url("../packs/assets/tabs/stats.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="experience"] .navicon > * { content: url("../packs/assets/icons/round-star.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="disciplines"] .navicon > * { content: url("../packs/assets/icons/ankh.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="blood"] .navicon > * { content: url("../packs/assets/icons/drop.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="features"] .navicon > * { content: url("../packs/assets/icons/cut-diamond.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="equipment"] .navicon > * { content: url("../packs/assets/tabs/equipment.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="biography"] .navicon > * { content: url("../packs/assets/icons/passport.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="notepad"] .navicon > * { content: url("../packs/assets/tabs/notepad.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab="settings"] .navicon > * { content: url("../packs/assets/tabs/settings.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs .lock-btn .fa-lock { content: url("../packs/assets/tabs/lock.webp"); }
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs .lock-btn .fa-lock-open { content: url("../packs/assets/tabs/lock-open.webp"); }
+
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs > [data-tab] {
+  padding: 2px;
+}
+
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs .lock-btn {
+  width: 46px;
+  max-width: none;
+  height: 46px;
+  margin: 2px;
+  padding: 0;
+}
+
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs :is(.navicon, .lock-btn) > * {
+  width: 100%;
+  height: 100%;
+  border-radius: 2px;
+  filter: saturate(0.45) brightness(0.8);
+}
+
+.vtm-v20-look .sheet.vampire.actor .sheet-tabs :is(.active .navicon, [data-tab]:hover .navicon, .lock-btn:hover) > * {
+  filter: none;
+}
+
 .vtm-v20-look .sheet.vampire.item .sheet-tabs {
   background: var(--vtm-surface);
   border-bottom: 2px solid var(--vtm-border);
