@@ -28,7 +28,23 @@
     ]
   },
   "esmodules": [
-    "scripts/babele.js"
+    "scripts/babele.js",
+    "scripts/v20-look.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    }
+  ],
+  "styles": [
+    "styles/v20.css"
   ],
   "packs": [
     {

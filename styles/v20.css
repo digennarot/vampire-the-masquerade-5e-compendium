@@ -1,0 +1,248 @@
+/*
+ * Look of the vampire sheets, adapted from Vampire: The Masquerade V20 for Foundry VTT
+ * https://github.com/The-Final-Artificer/Foundry-VTM-V20
+ *
+ * MIT License
+ *
+ * Copyright (c) 2025 The Final Artificer
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
+/* SIL Open Font License, see fonts/OFL-Cinzel.txt */
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel.ttf") format("truetype");
+  font-weight: 500 900;
+}
+
+/* Foundry loads this file after the wod5e styles, so these rules win over them. */
+.vtm-v20-look .sheet.vampire {
+  --vtm-bg: #1a1a1a;
+  --vtm-surface: #242424;
+  --vtm-border: #3a3a3a;
+  --vtm-red: #c41e3a;
+  --vtm-red-dim: #8b1528;
+  --vtm-red-glow: rgba(196, 30, 58, 0.4);
+  --vtm-red-text: #e0465c; /* V20 uses --vtm-red here, too dark to read at this size */
+  --vtm-gold: #c9a959;
+  --vtm-text: #ddd;
+  --vtm-text-bright: #f0ece4;
+
+  /* wod5e colors, light and dark theme */
+  --vampire-color-1: var(--vtm-red-dim);
+  --vampire-color-2: var(--vtm-red);
+  --vampire-color-3: var(--vtm-red);
+  --system-color-4: var(--vtm-surface);
+  --system-color-5: var(--vtm-text);
+  --system-color-7: var(--vtm-text);
+  --system-color-8: var(--vtm-bg);
+  --system-dark-color-2: var(--vtm-surface);
+  --system-dark-color-4: var(--vtm-text);
+  --input-text-color: var(--vtm-text);
+
+  border: 2px solid rgba(196, 30, 58, 0.5);
+  border-radius: 8px;
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.6);
+  font-family: "Cinzel", serif;
+}
+
+.vtm-v20-look .sheet.vampire .window-header {
+  background: var(--vtm-bg);
+  border-bottom: 2px solid var(--vtm-red);
+  color: var(--vtm-text);
+}
+
+.vtm-v20-look .sheet.vampire .window-content {
+  background: var(--vtm-bg);
+  color: var(--vtm-text);
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+}
+
+.vtm-v20-look .sheet.vampire .window-content .tab,
+.vtm-v20-look .sheet.vampire .window-content .actor-header {
+  color: var(--vtm-text);
+}
+
+.vtm-v20-look .sheet.vampire.actor .actor-header {
+  border-bottom: 2px solid var(--vtm-red);
+}
+
+/* Titles */
+.vtm-v20-look .sheet.vampire .field-header,
+.vtm-v20-look .sheet.vampire .resource-header,
+.vtm-v20-look .sheet.vampire .item-header .item-name,
+.vtm-v20-look .sheet.vampire .sheet-banner,
+.vtm-v20-look .sheet.vampire .charname,
+.vtm-v20-look .sheet.vampire button.vampire-button {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+}
+
+.vtm-v20-look .sheet.vampire .tab .resource-header {
+  color: var(--vtm-red-text);
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--vtm-red);
+}
+
+.vtm-v20-look .sheet.vampire .tab .field-header {
+  color: var(--vtm-gold);
+}
+
+.vtm-v20-look .sheet.vampire.actor .tab[data-tab="blood"] .resource-label {
+  font-size: 16px;
+}
+
+/* Cinzel is wider than the wod5e font: keep long names off the dots and buttons */
+.vtm-v20-look .sheet.vampire .stats-list {
+  font-size: 12px;
+}
+
+.vtm-v20-look .sheet.vampire button.vampire-button {
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: 1.1;
+  padding: 1px;
+}
+
+/* Cinzel has no real lowercase, so long texts keep the Foundry font */
+.vtm-v20-look .sheet.vampire :is(prose-mirror, .editor-content, .description-content, .collapsible-content, .power-description, .limited-description-body, .bane) {
+  font-family: var(--font-body);
+}
+
+.vtm-v20-look .sheet.vampire.actor .actor-header .charname {
+  color: var(--vtm-text-bright);
+  font-family: "Cinzel", serif;
+  font-size: 23px;
+  font-variant: small-caps;
+  -webkit-text-stroke-width: 0;
+}
+
+/* Boxes and fields */
+.vtm-v20-look .sheet.vampire input:not([type="checkbox"], [type="range"]),
+.vtm-v20-look .sheet.vampire select,
+.vtm-v20-look .sheet.vampire .resource,
+.vtm-v20-look .sheet.vampire .stats-container,
+.vtm-v20-look .sheet.vampire .item-list .category,
+.vtm-v20-look .sheet.vampire prose-mirror .editor-content {
+  background-color: var(--vtm-surface);
+  border: 1px solid var(--vtm-border);
+  border-radius: 3px;
+  color: var(--vtm-text);
+}
+
+.vtm-v20-look .sheet.vampire .profile-img {
+  border: 2px solid var(--vtm-red);
+  border-radius: 4px;
+}
+
+.vtm-v20-look .sheet.vampire .sheet-banner {
+  background-color: var(--vtm-red-dim);
+}
+
+/* Tabs */
+.vtm-v20-look .sheet.vampire .tabs-container {
+  background-color: var(--vtm-bg);
+  border-right: 2px solid var(--vtm-border);
+}
+
+.vtm-v20-look .sheet.vampire .sheet-tabs .lock-btn,
+.vtm-v20-look .sheet.vampire .sheet-tabs > [data-tab] .navicon {
+  background: var(--vtm-surface);
+  border: 1px solid var(--vtm-border);
+  border-radius: 3px;
+  color: var(--vtm-text);
+}
+
+.vtm-v20-look .sheet.vampire .sheet-tabs > [data-tab].active .navicon {
+  background: var(--vtm-red-dim);
+  border-color: var(--vtm-red);
+}
+
+.vtm-v20-look .sheet.vampire .sheet-tabs > [data-tab]:hover .navicon {
+  border-color: var(--vtm-red);
+  box-shadow: 0 0 6px var(--vtm-red-glow);
+}
+
+.vtm-v20-look .sheet.vampire.item .sheet-tabs {
+  background: var(--vtm-surface);
+  border-bottom: 2px solid var(--vtm-border);
+}
+
+.vtm-v20-look .sheet.vampire.item .sheet-tabs a {
+  color: var(--vtm-text);
+  font-size: 12px;
+}
+
+.vtm-v20-look .sheet.vampire.item .sheet-tabs a:is(.active, :hover) {
+  color: var(--vtm-red-text);
+  text-shadow: none;
+}
+
+/* Dots and damage boxes */
+.vtm-v20-look .sheet.vampire .resource-value-step,
+.vtm-v20-look .sheet.vampire .resource-value-static-step {
+  background-color: var(--vtm-surface);
+  border: 1.5px solid #555;
+}
+
+.vtm-v20-look .sheet.vampire .resource-value-step.active,
+.vtm-v20-look .sheet.vampire .resource-value-static-step.active {
+  background-color: var(--vtm-red);
+  border-color: var(--vtm-red);
+  box-shadow: 0 0 4px var(--vtm-red-glow), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+}
+
+.vtm-v20-look .sheet.vampire .resource-value-step:hover,
+.vtm-v20-look .sheet.vampire .resource-counter-step:hover {
+  border-color: var(--vtm-red);
+  box-shadow: 0 0 8px var(--vtm-red-glow);
+}
+
+.vtm-v20-look .sheet.vampire .rollable:hover {
+  color: var(--vtm-red-text);
+  text-shadow: 0 0 8px var(--vtm-red-glow);
+}
+
+/* Item icons: square and larger, wod5e crops them to a small circle */
+.vtm-v20-look .sheet.vampire .item-image {
+  flex: 0 0 34px;
+  height: 34px;
+  max-height: none;
+}
+
+.vtm-v20-look .sheet.vampire .item-image img {
+  width: 34px;
+  height: 34px;
+  max-width: none;
+  max-height: none;
+  border: none;
+  border-radius: 3px;
+  background: none;
+}
+
+.vtm-v20-look .sheet.vampire .icon.power-select {
+  width: 30px;
+  height: 30px;
+  max-width: none;
+  max-height: none;
+  border-radius: 3px;
+}

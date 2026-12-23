@@ -14,6 +14,8 @@ Upgrading from 1.x: the original module checks a different address for updates, 
 
 This is a fork of [Clownf1sh's original module](https://github.com/Clownf1sh/vampire-the-masquerade-5e-compendium), updated for Foundry v14.
 
+The module also restyles the vampire and ghoul sheets of `wod5e`, in both the light and dark theme. Each user can turn this off in Configure Settings, under the name of this module. The look and most Discipline symbols are adapted from [Vampire: The Masquerade V20 for Foundry VTT](https://github.com/The-Final-Artificer/Foundry-VTM-V20) by The Final Artificer (MIT License, included in `styles/v20.css`). The symbols in `packs/assets/icons` were made by Lorc, Delapouite, Skoll, Caro Asercion, GeneralAce135, Quoting and Zajkonur for [game-icons.net](https://game-icons.net), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), and were recoloured and framed for this module. The Cinzel font is under the SIL Open Font License (`fonts/OFL-Cinzel.txt`).
+
 Check the pack data after an edit: `npm install --no-save classic-level && node scripts/check-packs.mjs`
 
 Build the release zip from the last commit: `git -c core.autocrlf=false archive --format=zip -o module.zip HEAD`
@@ -43,6 +45,8 @@ https://github.com/digennarot/vampire-the-masquerade-5e-compendium/releases/late
 Se hai la versione 1.x, Foundry non ti proporrà l'aggiornamento, perché il modulo originale cerca le nuove versioni a un altro indirizzo. Disinstalla il vecchio modulo e installa questo dall'indirizzo qui sopra. Le modifiche fatte dentro i vecchi compendi vanno perse: prima di disinstallare, copia quegli oggetti nel tuo mondo.
 
 Questo modulo è un fork del [modulo originale di Clownf1sh](https://github.com/Clownf1sh/vampire-the-masquerade-5e-compendium), aggiornato per Foundry v14.
+
+Il modulo cambia anche l'aspetto delle schede di vampiri e ghoul di `wod5e`, con il tema chiaro e con quello scuro. Ognuno può disattivarla per sé nelle impostazioni di gioco, alla voce con il nome del modulo. La grafica e quasi tutti i simboli delle Discipline sono adattati da [Vampire: The Masquerade V20 for Foundry VTT](https://github.com/The-Final-Artificer/Foundry-VTM-V20) di The Final Artificer (licenza MIT, riportata in `styles/v20.css`). I simboli in `packs/assets/icons` sono di Lorc, Delapouite, Skoll, Caro Asercion, GeneralAce135, Quoting e Zajkonur per [game-icons.net](https://game-icons.net), con licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), ricolorati e incorniciati per questo modulo. Il font Cinzel è distribuito con la SIL Open Font License (`fonts/OFL-Cinzel.txt`).
 
 Per controllare i dati dei compendi dopo una modifica: `npm install --no-save classic-level && node scripts/check-packs.mjs`
 
