@@ -1,0 +1,80 @@
+{
+  "label": "Potenza del Sangue e Predatori",
+  "mapping": {
+    "description": "system.description"
+  },
+  "folders": {
+    "Predator Type": "Predatore",
+    "Blood Potency": "Potenza del Sangue"
+  },
+  "entries": {
+    "Blood Potency 0 (zero): Thin-blood": {
+      "name": "Potenza del Sangue 0 (zero): Sangue debole",
+      "description": "<p>Il Sangue è troppo diluito per dare i vantaggi e gli svantaggi dei veri vampiri.</p><p>■ Subisce i danni come un mortale. Quando guarisce, rimuove 1 danno Superficiale per ogni Prova di Risveglio.</p><p>■ La Gravità della Debolezza è 0: non avendo un clan, non ne ha nemmeno la debolezza.</p><p>■ Non può creare Legami di Sangue né ghoul, e il suo Abbraccio non ha esito certo.</p><p>■ Entra in frenesia solo per cause soprannaturali.</p><p>■ Alla luce diretta del sole subisce soltanto 1 danno Superficiale per turno.</p>"
+    },
+    "Blood Potency 1": {
+      "name": "Potenza del Sangue 1",
+      "description": "<p>■ Impeto Sanguigno: aggiunge alla riserva un dado Attributo.</p><p>■ Guarigione: rimuove 1 danno Superficiale per ogni Prova di Risveglio.</p><p>■ Nelle Prove di Risveglio per i poteri di livello 1 tira due dadi e tiene il migliore.</p><p>■ La Gravità della Debolezza è 1.</p>"
+    },
+    "Blood Potency 2": {
+      "name": "Potenza del Sangue 2",
+      "description": "<p>■ Guarigione: rimuove 2 danni Superficiali per ogni Prova di Risveglio.</p><p>■ Aggiunge un dado alle riserve per usare le Discipline o per resistervi.</p><p>■ Il sangue animale o in sacca vale la metà: ne serve il doppio per placare 1 Fame.</p>"
+    },
+    "Blood Potency 3": {
+      "name": "Potenza del Sangue 3",
+      "description": "<p>■ Impeto Sanguigno: aggiunge alla riserva due dadi Attributo.</p><p>■ Nelle Prove di Risveglio per i poteri di livello 2 o inferiore tira due dadi e tiene il migliore.</p><p>■ Il sangue animale o in sacca non placa più la Fame.</p><p>■ La Gravità della Debolezza è 2.</p>"
+    },
+    "Blood Potency 4": {
+      "name": "Potenza del Sangue 4",
+      "description": "<p>■ Guarigione: rimuove 3 danni Superficiali per ogni Prova di Risveglio.</p><p>■ Aggiunge due dadi alle riserve per usare le Discipline o per resistervi.</p><p>■ Quando si nutre da un umano, placa 1 Fame in meno.</p>"
+    },
+    "Blood Potency 5": {
+      "name": "Potenza del Sangue 5",
+      "description": "<p>■ Impeto Sanguigno: aggiunge alla riserva tre dadi Attributo.</p><p>■ Nelle Prove di Risveglio per i poteri di livello 3 o inferiore tira due dadi e tiene il migliore.</p><p>■ Può portare la Fame sotto 2 solo prosciugando e uccidendo un mortale.</p><p>■ La Gravità della Debolezza è 3.</p>"
+    },
+    "Blood Potency 6 and Greater": {
+      "name": "Potenza del Sangue 6 o più",
+      "description": "<p>Livelli raggiunti soltanto da pochi anziani, ormai lontani da qualsiasi umanità. Sono riservati ai personaggi del Narratore e non sono pensati per i giocatori.</p>"
+    },
+    "Alleycat": {
+      "name": "Randagio",
+      "description": "<p>Caccia con la forza: segue la preda, la sopraffà e beve, magari facendo passare tutto per una rapina.</p><p>■ Riceve una specialità: Intimidire (Rapina) o Rissa (Lotta)</p><p>■ Riceve un pallino in Potenza o Velocità</p><p>■ Perde un pallino di Umanità</p><p>■ Riceve tre pallini di Contatti nel mondo criminale</p>"
+    },
+    "Bagger": {
+      "name": "Accattone",
+      "description": "<p>Si procura sangue freddo rubandolo o comprandolo, da ospedali e mercato nero. I Ventrue non possono scegliere questo archetipo.</p><p>■ Riceve una specialità: Criminalità (Scassinare Serrature) o Bassifondi (Mercato Nero)</p><p>■ Riceve un pallino in Oscurazione o Stregoneria del Sangue (solo Tremere)</p><p>■ Riceve il Pregio di Nutrizione Stomaco di Ferro (•••)</p><p>■ Riceve il Difetto Nemico (••): qualcuno pensa di essere in credito, oppure c'è un altro motivo per stare lontano dalle strade</p>"
+    },
+    "Blood Leech": {
+      "name": "Sanguisuga",
+      "description": "<p>Beve da altri vampiri, con la caccia, il ricatto o facendosi pagare in Sangue. La società dei Fratelli lo vieta quasi ovunque.</p><p>■ Riceve una specialità: Rissa (Fratelli) o Furtività (contro i Fratelli)</p><p>■ Riceve un pallino in Proteide o Velocità</p><p>■ Perde un pallino di Umanità</p><p>■ Aumenta di uno la Potenza del Sangue</p><p>■ Riceve il Difetto Segreto Oscuro (••) Diablerista oppure il Difetto Evitato (••)</p><p>■ Riceve il Difetto di Nutrizione Esclusione di Preda (••) (mortali)</p>"
+    },
+    "Cleaver": {
+      "name": "Simulante",
+      "description": "<p>Si nutre di nascosto dalla propria famiglia mortale, o da quella di qualcun altro, continuando a farne parte. La famiglia va annotata sulla Mappa Relazionale. Per la Camarilla è una violazione della Masquerade in attesa di accadere.</p><p>■ Riceve una specialità: Convincere (Disorientare) o Sotterfugio (Insabbiare)</p><p>■ Riceve un pallino in Animalità o Dominazione</p><p>■ Riceve il Difetto Segreto Oscuro (•) Simulante</p><p>■ Riceve il Background Gregge (••)</p>"
+    },
+    "Consensualist": {
+      "name": "Consensualista",
+      "description": "<p>Beve solo da chi è d'accordo: finge una raccolta di sangue, frequenta chi gioca al vampiro o dice la verità. L'ultima strada viola la Masquerade.</p><p>■ Riceve una specialità: Medicina (Flebotomia) o Convincere (Vittime)</p><p>■ Riceve un pallino in Auspex o Robustezza</p><p>■ Riceve un pallino di Umanità</p><p>■ Riceve il Difetto Segreto Oscuro (•) Trasgressore della Masquerade</p><p>■ Riceve il Difetto di Nutrizione Esclusione di Preda (•) (non consenzienti)</p>"
+    },
+    "Farmer": {
+      "name": "Allevatore",
+      "description": "<p>Si nutre solo di animali per non mettere in pericolo gli umani, e la Fame non gli dà tregua. L'archetipo è vietato ai Ventrue e a chi ha Potenza del Sangue 3 o più.</p><p>■ Riceve una specialità: Affinità Animale (un animale specifico) o Sopravvivenza (Caccia)</p><p>■ Riceve un pallino in Animalità o Proteide</p><p>■ Riceve un pallino di Umanità</p><p>■ Riceve il Difetto di Nutrizione Vegano (••)</p>"
+    },
+    "Osiris": {
+      "name": "Osiride",
+      "description": "<p>Ha fan o fedeli che lo venerano e dai quali beve. Il sangue non manca, ma nemmeno i problemi con autorità, religioni e Camarilla.</p><p>■ Riceve una specialità: Occulto (una tradizione specifica) o Espressività (un tipo di intrattenimento)</p><p>■ Riceve un pallino in Ascendente o Stregoneria del Sangue (solo Tremere)</p><p>■ Spende tre pallini fra i Background Fama e Gregge</p><p>■ Spende due pallini fra i Difetti Nemici e i Difetti Mitici</p>"
+    },
+    "Sandman": {
+      "name": "Sandman",
+      "description": "<p>Beve da vittime addormentate, contando sulla furtività o sulle Discipline. Se non si svegliano, non sapranno mai che è passato.</p><p>■ Riceve una specialità: Medicina (Anestesia) o Furtività (Effrazione)</p><p>■ Riceve un pallino in Auspex o Oscurazione</p><p>■ Riceve un pallino di Risorse</p>"
+    },
+    "Scene Queen": {
+      "name": "Regina della scena",
+      "description": "<p>Si nutre dentro una sottocultura in cui è una figura ammirata. Chi intuisce la verità non viene creduto.</p><p>■ Riceve una specialità: Galateo, Autorità o Bassifondi (nella propria scena)</p><p>■ Riceve un pallino in Dominazione o Potenza</p><p>■ Riceve il Background Fama (•)</p><p>■ Riceve il Background Contatti (•)</p><p>■ Riceve il Difetto di Influenza Malvisto (•) (fuori dalla propria sottocultura) oppure il Difetto di Nutrizione Esclusione di Preda (•) (una sottocultura diversa)</p>"
+    },
+    "Siren": {
+      "name": "Sirena",
+      "description": "<p>Usa la seduzione per avvicinare le prede e coprire il morso. Una vecchia fiamma sopravvissuta può essere la sua Pietra Miliare o chi le dà la caccia; in questo caso va sulla Mappa Relazionale.</p><p>■ Riceve una specialità: Convincere (Seduzione) o Sotterfugio (Seduzione)</p><p>■ Riceve un pallino in Ascendente o Robustezza</p><p>■ Riceve il Pregio di Aspetto Attraente (••)</p><p>■ Riceve il Difetto Nemico (•): un amante respinto o un partner geloso</p>"
+    }
+  }
+}

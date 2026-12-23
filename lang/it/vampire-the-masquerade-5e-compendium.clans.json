@@ -1,0 +1,53 @@
+{
+  "label": "Clan",
+  "mapping": {
+    "description": "system.description",
+    "bane": "system.bane"
+  },
+  "entries": {
+    "Brujah": {
+      "name": "Brujah",
+      "description": "<p>Discipline: Ascendente, Potenza, Velocità</p><p>Ribelli, attivisti e pensatori che rifiutano l'ordine costituito. Il clan sceglie chi sta dalla parte degli oppressi, che lo faccia in piazza o sui libri.</p>",
+      "bane": "<p>La rabbia dei Brujah è sempre a fior di pelle. Quando il vampiro tira per resistere a una frenesia da rabbia, sottrae dalla riserva un numero di dadi pari alla Gravità della Debolezza. La riserva non può scendere sotto un dado.</p>"
+    },
+    "Caitiff": {
+      "name": "Vile",
+      "description": "<p>Discipline: tre a scelta</p><p>Vampiri senza clan, nati da un Abbraccio che non ha trasmesso i tratti del sire. Gli altri Fratelli li guardano dall'alto in basso, ma nessuna tradizione li vincola.</p>",
+      "bane": "<p>I Vili non hanno una debolezza comune, ma iniziano con il Difetto Sospetto (•) e alla creazione del personaggio non possono acquistare Status. Il Narratore può sempre imporre una penalità di uno o due dadi ai tiri Sociali con i Fratelli che li riconoscono come Vili, qualunque Status abbiano raggiunto. Migliorare una Disciplina costa in punti esperienza sei volte il livello acquistato.</p>"
+    },
+    "Gangrel": {
+      "name": "Gangrel",
+      "description": "<p>Discipline: Animalità, Proteide, Robustezza</p><p>Vagabondi e cacciatori, più a loro agio ai margini della città che nelle corti. Contano i risultati e la reputazione, molto meno il titolo o l'aspetto.</p>",
+      "bane": "<p>In frenesia il Gangrel manifesta tratti animali (un dettaglio fisico, un odore, un tic) in numero pari alla Gravità della Debolezza. I tratti restano anche per la notte successiva e ognuno riduce di 1 un Attributo deciso con il Narratore; in mancanza di idee migliori, Intelligenza o Persuasione. Se il vampiro cavalca l'onda della frenesia, può manifestare un solo tratto e subire una sola penalità.</p>"
+    },
+    "Malkavian": {
+      "name": "Malkavian",
+      "description": "<p>Discipline: Auspex, Dominazione, Oscurazione</p><p>Veggenti e folli, spesso le due cose insieme. Cercano mortali dotati di intuito, di visioni o di una mente già incrinata, che considerano un dono.</p>",
+      "bane": "<p>Ogni Malkavian soffre di almeno un disturbo mentale, definito con il Narratore alla creazione del personaggio. Quando subisce un Fallimento Bestiale o una Compulsione, una categoria di riserve (Fisiche, Sociali o Mentali) perde per tutta la scena un numero di dadi pari alla Gravità della Debolezza. La penalità si somma a quelle delle Compulsioni.</p>"
+    },
+    "Nosferatu": {
+      "name": "Nosferatu",
+      "description": "<p>Discipline: Animalità, Oscurazione, Potenza</p><p>L'Abbraccio li sfigura in modo irreversibile. Vivono nascosti, si aiutano fra loro e raccolgono i segreti di chi può mostrarsi in pubblico.</p>",
+      "bane": "<p>Tutti i Nosferatu contano come se avessero il Difetto Ripugnante (-2) e non possono mai migliorare il proprio Aspetto. Ogni tentativo di passare per umani subisce una penalità in dadi pari alla Gravità della Debolezza, anche con i poteri di Oscurazione Maschera dei Mille Volti e Guisa dell'Impostore.</p>"
+    },
+    "Thin-Blooded": {
+      "name": "Sangue debole",
+      "description": "<p>Discipline: Alchimia dei Sangue debole</p><p>Vampiri delle ultime generazioni, troppo lontani da Caino per ereditarne tutta la maledizione. Molti Fratelli li considerano una minaccia per la Masquerade e li eliminano appena possono.</p>"
+    },
+    "Toreador": {
+      "name": "Toreador",
+      "description": "<p>Discipline: Ascendente, Auspex, Velocità</p><p>Artisti, mecenati ed esteti. Abbracciano il talento e la bellezza, a volte con troppa fretta e con risultati di cui si pentono.</p>",
+      "bane": "<p>Quando si trova in un ambiente che non considera bello, il Toreador perde dalle riserve per usare le Discipline un numero di dadi pari alla Gravità della Debolezza. Il Narratore decide che cosa conta come brutto in base ai gusti del personaggio. Un Fallimento Bestiale lo porta spesso a perdersi in contemplazione, come descritto nelle regole delle Compulsioni.</p>"
+    },
+    "Tremere": {
+      "name": "Tremere",
+      "description": "<p>Discipline: Auspex, Dominazione, Stregoneria del Sangue</p><p>Stregoni un tempo uniti in una gerarchia di ferro, crollata con la distruzione della Prima Cappella di Vienna nel 2008. Oggi vendono le proprie arti e si contendono i resti del sapere perduto.</p>",
+      "bane": "<p>La vitae di un Tremere non può più creare Legami di Sangue con altri Fratelli, mentre lui può ancora subirne da vampiri di altri clan. Può legare mortali e ghoul, ma questi devono bere un numero di volte aggiuntive pari alla Gravità della Debolezza.</p>"
+    },
+    "Ventrue": {
+      "name": "Ventrue",
+      "description": "<p>Discipline: Ascendente, Dominazione, Robustezza</p><p>Aristocratici e dirigenti, convinti che governare gli altri Fratelli sia un loro diritto. Scelgono con cura chi Abbracciare, perché la progenie decide il prestigio del sire.</p>",
+      "bane": "<p>Il Ventrue può nutrirsi soltanto da una categoria precisa di mortali. Per bere da chiunque altro deve spendere un numero di punti Volontà pari alla Gravità della Debolezza, altrimenti rigetta il sangue. Con un tiro di Fermezza + Allerta (Difficoltà 4 o più) capisce se un mortale ha il sangue che gli serve.</p>"
+    }
+  }
+}

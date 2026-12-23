@@ -1,0 +1,511 @@
+{
+  "label": "Discipline",
+  "mapping": {
+    "description": "system.description"
+  },
+  "folders": {
+    "Level 1": "Livello 1",
+    "Level 2": "Livello 2",
+    "Level 3": "Livello 3",
+    "Level 4": "Livello 4",
+    "Level 5": "Livello 5",
+    "Protean": "Proteide",
+    "Thin-Blood Alchemy": "Alchimia dei Sangue debole",
+    "Animalism": "Animalità",
+    "Dominate": "Dominazione",
+    "Fortitude": "Robustezza",
+    "Blood Sorcery": "Stregoneria del Sangue",
+    "Celerity": "Velocità",
+    "Obfuscate": "Oscurazione",
+    "Rituals": "Rituali",
+    "Auspex": "Auspex",
+    "Presence": "Ascendente",
+    "Potence": "Potenza"
+  },
+  "entries": {
+    "Bond Famulus": {
+      "name": "Vincolare Famulus",
+      "description": "<p>Lega a sé un animale, che diventa il suo famulus: capisce ordini semplici e facilita gli altri poteri di Animalità.</p><p>■ Riserve di dadi: Carisma + Affinità Animale</p><p>■ Costo: l'animale deve bere il Sangue del vampiro in tre notti diverse, ognuna con una Prova di Risveglio. Chi inizia con questo potere ha già un famulus.</p><p>■ Sistema: dare ordini senza Sussurri Ferini richiede un tiro di Carisma + Affinità Animale (Difficoltà 2, di più per ordini complessi). Si può avere un solo famulus alla volta, sostituibile se muore. Su di lui Sussurri Ferini e Comunione di Spiriti sono gratuiti. Il famulus difende sé stesso e il padrone, ma non attacca ciò che non attaccherebbe per natura.</p><p>■ Durata: fino alla morte dell'animale. Se riceve vitae con regolarità, non invecchia.</p>"
+    },
+    "Sense The Beast": {
+      "name": "Percepire la Bestia",
+      "description": "<p>Avverte la Bestia e l'ostilità in chi gli sta intorno.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Fermezza + Animalità contro Autocontrollo + Sotterfugio</p><p>■ Sistema: con una vittoria il vampiro capisce quanto è ostile il bersaglio e se ospita una Bestia, cioè se è un vampiro o un lupo mannaro. Con una vittoria critica scopre anche il tipo esatto di creatura e il suo livello di Fame o Rabbia. Funziona sia in modo attivo sia come avvertimento di intenzioni aggressive nelle vicinanze.</p><p>■ Durata: passiva</p>"
+    },
+    "Feral Whispers": {
+      "name": "Sussurri Ferini",
+      "description": "<p>Parla con gli animali e li richiama.</p><p>■ Riserve di dadi: Persuasione + Animalità, Carisma + Animalità</p><p>■ Costo: una Prova di Risveglio per ogni tipo di animale scelto nella scena, che copre un richiamo e conversazioni illimitate. Gratuito con il famulus.</p><p>■ Sistema: conversare non richiede tiri. Per ottenere un servizio si tira Persuasione + Animalità: Difficoltà 3 per far sorvegliare un parco a un uccello, 6 per far difendere un luogo fino alla morte. Per richiamare gli animali si tira Carisma + Animalità, con Difficoltà in base alla loro rarità; il margine decide quanti ne arrivano e una vittoria critica richiama quasi tutti quelli della zona. Gli animali devono essere già presenti nei dintorni e, se minacciati, fuggono o attaccano.</p><p>■ Durata: una scena</p>"
+    },
+    "Animal Succulence": {
+      "name": "Succulenza Animale",
+      "description": "<p>Trae più nutrimento dagli animali e può consumare il proprio famulus.</p><p>■ Costo: gratuito</p><p>■ Sistema: nutrirsi di animali placa 1 Fame in più, e per le penalità al sangue animale la Potenza del Sangue conta come due livelli in meno. Consumare il famulus placa 4 Fame, qualunque sia la sua taglia, ma non può togliere l'ultimo dado Fame. Inoltre aumenta di due pallini l'Attributo più affine all'animale, deciso dal Narratore, fino al pasto successivo o finché la Fame non arriva a 5.</p><p>■ Durata: passiva</p>"
+    },
+    "Quell The Beast": {
+      "name": "Domare la Bestia",
+      "description": "<p>Fissando il bersaglio negli occhi, ne addormenta la Bestia.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Carisma + Animalità contro Costituzione + Fermezza</p><p>■ Sistema: un mortale sconfitto cade in una profonda apatia per la scena e agisce solo per restare in vita. Un vampiro sconfitto non può usare l'Impeto Sanguigno né ottenere critici caotici per un turno più uno per punto di margine. Una vittoria critica contro un vampiro ne interrompe anche la frenesia.</p><p>■ Durata: una scena, oppure un turno più il margine contro i vampiri</p>"
+    },
+    "Unliving Hive": {
+      "name": "Alveare Non Vivente",
+      "description": "<p>Estende i poteri di Animalità agli sciami di insetti.</p><p>■ Amalgama: Oscurazione 2</p><p>■ Costo: nessun costo aggiuntivo</p><p>■ Sistema: uno sciame conta come una sola creatura e può diventare un famulus. Può annidarsi nel corpo del vampiro, dove solo i raggi X lo rivelano. Ha Salute 5 e 8 dadi per resistere agli attacchi; Rissa gli infligge danni Superficiali, fuoco e insetticidi danni Aggravati. Può spiare, distrarre (penalità di due dadi ai tiri di un singolo bersaglio) o spaventare i mortali (da uno a tre dadi in più a Intimidire).</p><p>■ Durata: passiva</p>"
+    },
+    "Subsume The Spirit": {
+      "name": "Comunione di Spiriti",
+      "description": "<p>Trasferisce la propria mente nel corpo di un animale.</p><p>■ Costo: una Prova di Risveglio; gratuito con il famulus</p><p>■ Riserve di dadi: Persuasione + Animalità</p><p>■ Sistema: Difficoltà 4. Con una vittoria il vampiro controlla l'animale e ne usa i sensi per una scena, con una vittoria critica a tempo indeterminato. Il suo corpo resta immobile come in torpore. Di giorno deve riuscire a restare sveglio; la vista del sole richiede un tiro contro la frenesia da paura, ma non lo ferisce. Un danno al corpo originale interrompe il potere. Se l'animale muore, il vampiro subisce 1 danno Aggravato alla Volontà.</p><p>■ Durata: una scena o a tempo indeterminato</p>"
+    },
+    "Animal Dominion": {
+      "name": "Supremazia Animale",
+      "description": "<p>Comanda interi branchi e stormi, fino al sacrificio.</p><p>■ Costo: due Prove di Risveglio</p><p>■ Riserve di dadi: Carisma + Animalità</p><p>■ Sistema: si sceglie un tipo di animale e si dà un ordine. Far cercare una persona a uno stormo di corvi ha Difficoltà 3, lanciare un branco di cani in un attacco suicida contro un vampiro ha Difficoltà 5. Il potere non richiama animali: agisce su quelli presenti, che possono ricevere l'ordine di tornare a compito finito.</p><p>■ Durata: una scena o fino al compimento dell'ordine</p>"
+    },
+    "Drawing Out The Beast": {
+      "name": "Estirpare la Bestia",
+      "description": "<p>Scarica la propria frenesia su qualcuno vicino.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Prontezza + Animalità contro Autocontrollo + Fermezza</p><p>■ Sistema: si usa al posto del tiro di Volontà per resistere a una frenesia da paura o da rabbia. Con una vittoria la frenesia colpisce il bersaglio, mortale o vampiro. Con un fallimento il vampiro entra in frenesia. Non funziona con la frenesia da Fame. Si può ripetere finché ci sono bersagli e Prove di Risveglio disponibili.</p><p>■ Durata: quella della frenesia</p>"
+    },
+    "Heightened Senses": {
+      "name": "Sensi Amplificati",
+      "description": "<p>Vede al buio, sente gli ultrasuoni e fiuta la paura.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Prontezza + Fermezza</p><p>■ Sistema: il vampiro aggiunge i pallini di Auspex a tutti i tiri di percezione. Davanti a uno stimolo estremo, come un'esplosione o un lampo, deve superare un tiro di Prontezza + Fermezza (Difficoltà 3 o più) o subisce una penalità di tre dadi alla percezione per il resto della scena.</p><p>■ Durata: fino alla disattivazione. Oltre una scena senza pause, il Narratore può chiedere di spendere Volontà.</p>"
+    },
+    "Sense The Unseen": {
+      "name": "Percepire l'Invisibile",
+      "description": "<p>Avverte ciò che è nascosto con mezzi soprannaturali: vampiri sotto Oscurazione, spie di Auspex, fantasmi.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Prontezza + Auspex o Fermezza + Auspex</p><p>■ Sistema: in presenza di qualcosa di nascosto il Narratore tira di nascosto Prontezza + Auspex contro una Difficoltà a sua scelta, oppure in un confronto con la riserva di chi si nasconde (per esempio Prontezza + Oscurazione). Se il vampiro cerca attivamente, tira Fermezza + Auspex.</p><p>■ Durata: passiva</p>"
+    },
+    "Premonition": {
+      "name": "Premonizione",
+      "description": "<p>Riceve lampi di intuizione che lo avvertono o gli rivelano un dettaglio.</p><p>■ Costo: gratuito o una Prova di Risveglio</p><p>■ Riserve di dadi: Fermezza + Auspex</p><p>■ Sistema: quando lo ritiene opportuno, il Narratore offre un indizio o un avvertimento; il limite consigliato è uno per scena. Il vampiro può anche provocare una visione su un argomento con una Prova di Risveglio e un tiro di Fermezza + Auspex: più successi, più dettagli.</p><p>■ Durata: passiva</p>"
+    },
+    "Scry The Soul": {
+      "name": "Scrutare l'Anima",
+      "description": "<p>Legge l'aura di una persona.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Intelligenza + Auspex contro Autocontrollo + Sotterfugio</p><p>■ Sistema: con una vittoria il Narratore risponde con sincerità a un numero di domande pari al margine: stato emotivo, Risonanza del sangue, natura soprannaturale, influssi magici, diablerie nell'ultimo anno. Una vittoria critica rivela qualcosa di inatteso. Si può anche cercare un tratto preciso in una folla, con Difficoltà da 3 (una stanza) a 6 o più (una festa affollata).</p><p>■ Durata: un turno o a discrezione del Narratore</p>"
+    },
+    "Share The Senses": {
+      "name": "Condivisione Sensoriale",
+      "description": "<p>Vede, sente e percepisce attraverso i sensi di un altro, senza perdere i propri.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Fermezza + Auspex</p><p>■ Sistema: Difficoltà 3, più alta con distanza e distrazioni. Con uno sconosciuto serve la linea di vista; con chi ha ancora in corpo il Sangue del vampiro funziona anche da lontano. Il bersaglio di solito non se ne accorge, ma Percepire l'Invisibile può rivelare l'intruso. Per scacciarlo serve un confronto di Prontezza + Fermezza; chi viene scacciato non può riprovare fino alla notte successiva.</p><p>■ Durata: una scena</p>"
+    },
+    "Spirit's Touch": {
+      "name": "Tocco degli Spiriti",
+      "description": "<p>Toccando un oggetto o un luogo, percepisce le emozioni lasciate da chi c'è stato.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Intelligenza + Auspex</p><p>■ Sistema: la Difficoltà dipende dall'informazione: 3 per l'emozione di chi ha usato un'arma pochi giorni prima, 6 o più per il luogo in cui fu scritta una lettera di tre secoli fa. Ogni punto di margine rivela una persona e una circostanza in più, dalla più recente all'indietro.</p><p>■ Durata: un turno</p>"
+    },
+    "Clairvoyance": {
+      "name": "Chiaroveggenza",
+      "description": "<p>In trance, raccoglie informazioni su tutto ciò che accade in un isolato.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Intelligenza + Auspex</p><p>■ Sistema: Difficoltà 3 per la propria dimora, 7 o più per un quartiere sconosciuto e affollato. Nel proprio rifugio si aggiunge il valore base di Rifugio. Il vampiro può fare circa una domanda per punto di margine; le informazioni nascoste di proposito possono costare di più. Una vittoria critica rivela qualcosa di importante. Può anche sorvegliare gli eventi in corso, se resta nella zona.</p><p>■ Durata: pochi minuti per raccogliere informazioni, fino a una notte per sorvegliare</p>"
+    },
+    "Possession": {
+      "name": "Possessione",
+      "description": "<p>Prende il controllo completo del corpo di un mortale.</p><p>■ Amalgama: Dominazione 3</p><p>■ Costo: due Prove di Risveglio</p><p>■ Riserve di dadi: Fermezza + Auspex contro Fermezza + Intelligenza</p><p>■ Sistema: funziona solo sui mortali e richiede il contatto visivo; un ghoul deve essere legato al vampiro da un Legame di Sangue. Con un fallimento totale la vittima diventa immune per il resto della storia.</p><p>Il corpo del vampiro resta in trance e solo un danno Aggravato lo risveglia. Attraverso la vittima può usare Auspex, Ascendente e Dominazione, ma non ne legge i pensieri né ne usa le Abilità. Per imitarla tira Persuasione + Espressività contro Prontezza + Intuito.</p><p>Di giorno deve riuscire a restare sveglio. Se la vittima subisce danni Aggravati, serve un tiro di Fermezza + Auspex (Difficoltà 2 + danni) per mantenere il controllo. Se muore, il vampiro subisce 3 danni Aggravati alla Volontà. Il Narratore può assegnare Macchie.</p><p>■ Durata: fino all'interruzione, volontaria o meno</p>"
+    },
+    "Telepathy": {
+      "name": "Telepatia",
+      "description": "<p>Legge le menti e trasmette i propri pensieri.</p><p>■ Costo: una Prova di Risveglio, più un punto Volontà contro vampiri non consenzienti</p><p>■ Riserve di dadi: Fermezza + Auspex contro Prontezza + Sotterfugio</p><p>■ Sistema: trasmettere pensieri richiede solo la linea di vista. Per leggere una mente bisogna guardare il bersaglio negli occhi e vincere il confronto, a meno che sia un mortale consenziente. Una vittoria rivela i pensieri superficiali, un margine più alto i ricordi lontani o sepolti. Una vittoria critica offre un quadro coerente di pensieri e intenzioni.</p><p>■ Durata: circa un minuto per Prova di Risveglio, una scena intera con soggetti consenzienti</p>"
+    },
+    "A Taste For Blood": {
+      "name": "Assaggio del Sangue",
+      "description": "<p>Una goccia di sangue rivela qualcosa di chi l'ha versata.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Fermezza + Stregoneria del Sangue</p><p>■ Sistema: Difficoltà 3. Una vittoria rivela Risonanza e intensità del sangue umano, e se appartiene a un mortale, un ghoul, un vampiro o un'altra creatura; di un vampiro rivela anche la Potenza del Sangue approssimativa. Una vittoria critica svela se ha mai commesso diablerie, la generazione (con un'approssimazione di uno) e il tipo di creatura, se il vampiro la conosce.</p><p>■ Durata: non applicabile</p>"
+    },
+    "Corrosive Vitae": {
+      "name": "Vitae Corrosiva",
+      "description": "<p>Il suo Sangue corrode la materia inanimata.</p><p>■ Costo: una o più Prove di Risveglio</p><p>■ Sistema: nessun tiro. Il vampiro si concentra per un turno e versa il Sangue da una ferita su un oggetto non vivente; la carne dei Fratelli non ne risente. Ogni Prova di Risveglio corrode circa 35 cm di materia in ogni direzione in cinque minuti, di più per rame e ghisa. Acciaio e leghe si rovinano soltanto, e il Narratore decide se si indeboliscono.</p><p>■ Durata: non applicabile</p>"
+    },
+    "Extinguish Vitae": {
+      "name": "Estinguere Vitae",
+      "description": "<p>Rende inerte parte del Sangue di un altro vampiro e ne risveglia la Fame.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Intelligenza + Stregoneria del Sangue contro Costituzione + Autocontrollo</p><p>■ Sistema: serve la linea di vista e un turno di concentrazione. Una vittoria aumenta di 1 la Fame del bersaglio, una vittoria critica di 2. Se vede chi lo colpisce, il bersaglio può riconoscerlo con Intelligenza + Occulto contro Prontezza + Sotterfugio.</p><p>■ Durata: non applicabile</p>"
+    },
+    "Blood of Potency": {
+      "name": "Potenza Sanguigna",
+      "description": "<p>Concentra il proprio Sangue e lo rende per poco più potente.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Fermezza + Stregoneria del Sangue</p><p>■ Sistema: Difficoltà 2 + Potenza del Sangue. Una vittoria aumenta di 1 la Potenza del Sangue, una vittoria critica di 2, anche oltre il limite imposto dalla generazione.</p><p>■ Durata: una scena o una notte</p>"
+    },
+    "Scorpion's Touch": {
+      "name": "Tocco dello Scorpione",
+      "description": "<p>Trasforma il proprio Sangue in un veleno paralizzante.</p><p>■ Costo: una o più Prove di Risveglio</p><p>■ Riserve di dadi: Forza + Stregoneria del Sangue contro Costituzione + Occulto o Robustezza</p><p>■ Sistema: ogni Prova di Risveglio richiede un turno e produce una dose, che copre un'arma da taglio o riempie la bocca per uno sputo (attacco con Destrezza + Atletica, schivabile come un attacco a distanza). Agisce per contatto: non si può versare nelle bevande, iniettare né usare su frecce e proiettili. Chi beve il Sangue avvelenato dalla vena è colpito in automatico.</p><p>Se il veleno va a segno si tira il confronto. Con una vittoria infligge il margine in danni alla Salute: Aggravati ai mortali, Superficiali non dimezzati ai vampiri. Un mortale che subisce anche 1 solo danno perde i sensi.</p><p>■ Durata: il veleno resta attivo per una scena</p>"
+    },
+    "Theft of Vitae": {
+      "name": "Furto di Vitae",
+      "description": "<p>Apre da lontano un'arteria della vittima e ne attira il sangue fino alla propria bocca.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Prontezza + Stregoneria del Sangue contro Prontezza + Occulto</p><p>■ Sistema: il bersaglio dev'essere un mortale in linea di vista. Con una vittoria il vampiro si nutre a distanza al doppio della velocità normale, al triplo con una vittoria critica, ma non può fare altro. La vittima resta inerte come durante il Bacio e alla fine la ferita si chiude senza lasciare tracce. Visto da altri, è una grave violazione della Masquerade.</p><p>■ Durata: un pasto</p>"
+    },
+    "Baal's Caress": {
+      "name": "Carezza di Baal",
+      "description": "<p>Un veleno di Sangue letale per mortali e Fratelli.</p><p>■ Costo: una o più Prove di Risveglio</p><p>■ Riserve di dadi: Forza + Stregoneria del Sangue contro Costituzione + Occulto o Robustezza</p><p>■ Sistema: si usa come Tocco dello Scorpione, con gli stessi limiti. Con una vittoria infligge il margine in danni Aggravati alla Salute, a mortali e vampiri. Un mortale che subisce anche 1 solo danno muore. Contro un vampiro ferito si ripete il confronto: con una seconda vittoria entrerà in torpore al prossimo sonno.</p><p>■ Durata: il veleno resta attivo per una scena</p>"
+    },
+    "Cauldron of Blood": {
+      "name": "Calderone di Sangue",
+      "description": "<p>Fa bollire il sangue nelle vene della vittima.</p><p>■ Costo: una Prova di Risveglio e una o più Macchie</p><p>■ Riserve di dadi: Fermezza + Stregoneria del Sangue contro Autocontrollo + Occulto o Robustezza</p><p>■ Sistema: bisogna toccare la vittima (Destrezza + Atletica in combattimento). Ogni punto di margine infligge 1 danno Aggravato. Un mortale che subisce almeno 1 danno muore. Un vampiro aumenta la Fame di 1 per ogni danno, fino a 5.</p><p>■ Durata: un turno</p>"
+    },
+    "Cat's Grace": {
+      "name": "Grazia Felina",
+      "description": "<p>Equilibrio perfetto su cornicioni, cavi e appoggi sottilissimi.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro supera in automatico i tiri di Destrezza o Atletica per mantenere l'equilibrio, purché l'appoggio regga il suo peso.</p><p>■ Durata: passiva</p>"
+    },
+    "Rapid Reflexes": {
+      "name": "Riflessi Veloci",
+      "description": "<p>Reagisce anche ai proiettili in arrivo.</p><p>■ Costo: gratuito</p><p>■ Sistema: nessuna penalità alla difesa contro le Armi da fuoco se manca una copertura. Una volta per turno il vampiro può compiere gratis un'azione minore che costerebbe fino a due dadi, come estrarre o ricaricare un'arma.</p><p>■ Durata: passiva</p>"
+    },
+    "Fleetness": {
+      "name": "Rapidità",
+      "description": "<p>Si muove e reagisce a velocità vertiginosa.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il vampiro aggiunge i pallini di Velocità ai tiri di Destrezza fuori dal combattimento. Una volta per turno può farlo anche quando si difende con Destrezza + Atletica.</p><p>■ Durata: una scena</p>"
+    },
+    "Blink": {
+      "name": "Batter d'Occhio",
+      "description": "<p>Raggiunge il bersaglio in un istante, quasi si teletrasportasse.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Destrezza + Atletica, o altra riserva secondo il caso</p><p>■ Sistema: il vampiro percorre in linea retta meno di 50 metri e nello stesso turno può ancora agire, per esempio attaccare. Conta come già in mischia dall'inizio del turno. Su terreno pericoloso serve un tiro di Destrezza + Atletica per non inciampare e fermarsi a metà strada.</p>"
+    },
+    "Traversal": {
+      "name": "Traslazione",
+      "description": "<p>Corre su pareti verticali e sull'acqua.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Destrezza + Atletica</p><p>■ Sistema: Difficoltà da 3 (superficie inclinata con appigli) a 6 (parete liscia, acqua aperta). Più alto è il margine, più lontano arriva. Il Narratore avverte se la meta è fuori portata: come regola, oltre 60 metri sull'acqua o 30 piani su un edificio.</p><p>■ Durata: un turno</p>"
+    },
+    "Draught of Elegance": {
+      "name": "Sorso della Finezza",
+      "description": "<p>Chi beve il suo Sangue ne condivide la Velocità.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: chi beve direttamente dal vampiro una quantità di Sangue pari a una Prova di Risveglio ottiene metà dei suoi pallini di Velocità (per difetto) e gli stessi poteri fino a quel livello, esclusi quelli di amalgama. Il sorso conta come primo passo verso un Legame di Sangue.</p><p>■ Durata: una notte; per i vampiri, fino al pasto successivo o a Fame 5</p>"
+    },
+    "Unerring Aim": {
+      "name": "Mira Infallibile",
+      "description": "<p>Per lui il bersaglio è come immobile.</p><p>■ Amalgama: Auspex 2</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: si usa prima di un attacco a distanza. Il bersaglio non tira per schivare o difendersi e l'attacco ha Difficoltà 1. Chi ha Velocità 5 può annullare il potere con una propria Prova di Risveglio.</p><p>■ Durata: un attacco</p>"
+    },
+    "Lightning Strike": {
+      "name": "Colpo Fulmineo",
+      "description": "<p>Colpisce troppo in fretta perché l'avversario possa reagire.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: si usa prima di un attacco di Rissa o Mischia. Il bersaglio non tira per schivare o difendersi e l'attacco ha Difficoltà 1. Chi ha Velocità 5 può annullare il potere con una propria Prova di Risveglio.</p><p>■ Durata: un attacco</p>"
+    },
+    "Split Second": {
+      "name": "Spaccare il Secondo",
+      "description": "<p>Agisce prima che gli eventi si compiano.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il giocatore può correggere la narrazione del Narratore, entro limiti ragionevoli: attraversare una porta prima che si chiuda, aggirare un'imboscata appena scattata, sottrarsi a un'esplosione. L'azione deve durare pochi secondi. Il Narratore decide se serve un tiro di Abilità.</p><p>■ Durata: circa un'azione, a discrezione del Narratore</p>"
+    },
+    "Cloud Memory": {
+      "name": "Annebbiare la Mente",
+      "description": "<p>Con la parola «Dimentica!» cancella gli ultimi minuti dalla memoria della vittima.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Carisma + Dominazione contro Prontezza + Fermezza</p><p>■ Sistema: nessun tiro contro un mortale ignaro. Contro chi resiste o contro un vampiro serve il confronto. Non si creano ricordi nuovi: se interrogata, la vittima si accorge del vuoto.</p><p>■ Durata: a tempo indeterminato</p>"
+    },
+    "Compel": {
+      "name": "Comando",
+      "description": "<p>Impartisce con lo sguardo un ordine breve, da eseguire alla lettera.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Carisma + Dominazione contro Intelligenza + Fermezza</p><p>■ Sistema: l'ordine dev'essere una frase breve, eseguibile in un turno. Se è ambiguo, il Narratore può interpretarlo in modo sfavorevole o farlo fallire. Nessun tiro contro un mortale ignaro. Serve il confronto contro chi resiste, contro un vampiro, contro chi è già stato Dominato nella stessa scena o se l'ordine va contro la natura della vittima.</p><p>■ Durata: al massimo una scena</p>"
+    },
+    "Dementation": {
+      "name": "Demenza",
+      "description": "<p>Una conversazione qualunque risveglia i demoni interiori della vittima.</p><p>■ Amalgama: Oscurazione 2</p><p>■ Costo: una Prova di Risveglio per scena</p><p>■ Riserve di dadi: Persuasione + Dominazione contro Autocontrollo + Intelligenza</p><p>■ Sistema: dopo aver parlato con la vittima, una volta per turno il vampiro può attaccarla con il confronto e infliggerle danni Superficiali alla Volontà. Un mortale Menomato in questo modo ha un crollo nervoso o psicotico; un vampiro Menomato subisce subito una Compulsione scelta da chi usa il potere. Ogni vittima in più richiede un'altra Prova di Risveglio.</p><p>■ Durata: una scena</p>"
+    },
+    "Mesmerize": {
+      "name": "Mesmerismo",
+      "description": "<p>Impartisce ordini complessi a chi sostiene il suo sguardo.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Persuasione + Dominazione contro Intelligenza + Fermezza</p><p>■ Sistema: servono lo sguardo della vittima e un ambiente abbastanza tranquillo. L'ordine va eseguito subito e non può contenere condizioni. Nessun tiro contro un mortale ignaro; serve il confronto contro chi resiste, contro un vampiro o se l'ordine va contro la natura della vittima.</p><p>■ Durata: fino all'esecuzione dell'ordine o alla fine della scena</p>"
+    },
+    "Submerged Directive": {
+      "name": "Suggestione Post-Ipnotica",
+      "description": "<p>Lascia nella mente della vittima un ordine che si attiverà più avanti.</p><p>■ Costo: nessun costo aggiuntivo</p><p>■ Sistema: funziona come Mesmerismo, ma l'ordine resta dormiente finché non si verifica uno stimolo preciso: una data, una persona, una frase. Non scade mai. Ogni vittima può averne uno solo. Il Narratore può tirare in segreto, perché l'esito si scopre solo al momento dell'attivazione.</p><p>■ Durata: passiva</p>"
+    },
+    "The Forgetful Mind": {
+      "name": "Oblio della Mente",
+      "description": "<p>Riscrive i ricordi della vittima.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Persuasione + Dominazione contro Intelligenza + Fermezza</p><p>■ Sistema: il vampiro descrive a voce i nuovi ricordi e la vittima li accetta come propri. Ogni punto di margine permette di aggiungere o togliere un ricordo in più. I ricordi restano vaghi e possono cedere a domande insistenti; una vittoria critica li rende perfetti. Il potere non rivela quelli veri.</p><p>■ Durata: a tempo indeterminato</p>"
+    },
+    "Rationalize": {
+      "name": "Razionalizzazione",
+      "description": "<p>La vittima crede di aver agito di propria volontà.</p><p>■ Costo: nessun costo aggiuntivo</p><p>■ Sistema: vale per tutto ciò che la vittima fa sotto l'effetto di Dominazione. Se qualcuno insiste, può tirare Prontezza + Allerta (Difficoltà 5): con una vittoria comincia a dubitare di sé. Un uso prolungato può causare gravi traumi mentali.</p><p>■ Durata: a tempo indeterminato</p>"
+    },
+    "Mass Manipulation": {
+      "name": "Manipolazione di Massa",
+      "description": "<p>Estende Dominazione a un intero gruppo.</p><p>■ Costo: una Prova di Risveglio, oltre al costo del potere amplificato</p><p>■ Sistema: il vampiro usa un altro potere di Dominazione su più persone insieme, mortali o vampiri. Tutte devono vedergli gli occhi. L'eventuale tiro si fa contro il membro più forte del gruppo.</p><p>■ Durata: quella del potere amplificato</p>"
+    },
+    "Terminal Decree": {
+      "name": "Decreto Terminale",
+      "description": "<p>I suoi ordini possono portare la vittima alla morte.</p><p>■ Costo: nessun costo aggiuntivo in Fame, ma quello in Umanità può essere grave</p><p>■ Sistema: gli ordini che causano ferite o morte non falliscono più in automatico: la vittima può soltanto resistere con il confronto previsto dal potere usato.</p><p>■ Durata: passiva</p>"
+    },
+    "Resilience": {
+      "name": "Resilienza",
+      "description": "<p>Il corpo sopporta più danni.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro aggiunge i pallini di Robustezza alla Salute.</p><p>■ Durata: passiva</p>"
+    },
+    "Unswayable Mind": {
+      "name": "Mente Inamovibile",
+      "description": "<p>Resiste a lusinghe, minacce e controllo mentale.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro aggiunge i pallini di Robustezza ai tiri per resistere a coercizione, intimidazione, seduzione e simili, anche soprannaturali come Dominazione e Ascendente.</p><p>■ Durata: passiva</p>"
+    },
+    "Enduring Beasts": {
+      "name": "Bestie Durevoli",
+      "description": "<p>Trasmette la propria resistenza agli animali.</p><p>■ Amalgama: Animalità 1</p><p>■ Costo: gratuito per il famulus; una Prova di Risveglio per altri animali</p><p>■ Riserve di dadi: Costituzione + Animalità (per animali diversi dal famulus)</p><p>■ Sistema: ogni animale ottiene livelli di Salute aggiuntivi pari ai pallini di Robustezza del vampiro. Sul famulus l'effetto è automatico. Per gli altri serve un tiro a Difficoltà 3, che rafforza un animale per punto di margine. Alla fine si toglie prima la Salute intatta, e l'animale può morirne.</p><p>■ Durata: una scena</p>"
+    },
+    "Toughness": {
+      "name": "Solidità",
+      "description": "<p>Ignora i colpi che fermerebbero un altro vampiro.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il vampiro sottrae i pallini di Robustezza da ogni danno Superficiale subito, prima di dimezzarlo. Il danno non può scendere sotto 1.</p><p>■ Durata: una scena</p>"
+    },
+    "Defy Bane": {
+      "name": "Sfidare Flagello",
+      "description": "<p>Resiste per un po' a fuoco, sole e altre ferite gravi.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Prontezza + Sopravvivenza (per attivarlo di riflesso)</p><p>■ Sistema: durante la scena il vampiro può trasformare in Superficiali tanti danni Aggravati quanti sono i suoi pallini di Robustezza. Quei danni non si possono guarire fino alla fine della scena. Esaurito il limite, può rinnovare il potere con un'altra Prova di Risveglio. Se è colto di sorpresa può attivarlo con un tiro a Difficoltà 3, pagando il costo solo se riesce.</p><p>■ Durata: una scena o fino a esaurimento</p>"
+    },
+    "Fortify the Inner Facade": {
+      "name": "Fortificare la Facciata Interiore",
+      "description": "<p>Protegge pensieri ed emozioni da chi vuole leggerli.</p><p>■ Costo: gratuito</p><p>■ Sistema: aumenta la Difficoltà di Scrutare l'Anima, Telepatia e poteri simili di metà dei pallini di Robustezza (per eccesso). Se il potere concede già un tiro per resistere, il vampiro aggiunge invece tutti i pallini di Robustezza alla riserva.</p><p>■ Durata: una scena</p>"
+    },
+    "Draught of Endurance": {
+      "name": "Sorso della Tenacia",
+      "description": "<p>Chi beve il suo Sangue ne condivide la Robustezza.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: chi beve direttamente dal vampiro una quantità di Sangue pari a una Prova di Risveglio ottiene metà dei suoi pallini di Robustezza (per difetto) e gli stessi poteri fino a quel livello.</p><p>■ Durata: una notte; per i vampiri, fino al pasto successivo o a Fame 5</p>"
+    },
+    "Flesh of Marble": {
+      "name": "Carne di Marmo",
+      "description": "<p>La pelle diventa dura come pietra.</p><p>■ Costo: due Prove di Risveglio</p><p>■ Sistema: in ogni turno il vampiro ignora la prima fonte di danno fisico, fuoco compreso ma non la luce del sole. Una vittoria critica dell'attaccante supera la protezione.</p><p>■ Durata: una scena</p>"
+    },
+    "Prowess From Pain": {
+      "name": "Prestanza dal Dolore",
+      "description": "<p>Ogni ferita lo rende più forte.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il vampiro ignora le penalità ai dadi dovute ai danni alla Salute, compresa la Menomazione. Per ogni livello di danno sulla Salute, di qualsiasi tipo, può aumentare di un pallino un Attributo Fisico. Nessun Attributo può superare il valore dell'Impeto Sanguigno + 6 e i valori derivati non cambiano.</p><p>■ Durata: una scena</p>"
+    },
+    "Cloak of Shadows": {
+      "name": "Manto d'Ombre",
+      "description": "<p>Immobile, si confonde con ciò che lo circonda.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro deve restare fermo, in silenzio e avere un minimo di copertura. Solo mezzi meccanici o soprannaturali possono individuarlo. L'effetto finisce se si muove o viene scoperto in altro modo. Valgono le regole generali di Oscurazione.</p><p>■ Durata: una scena</p>"
+    },
+    "Silence of Death": {
+      "name": "Silenzio di Morte",
+      "description": "<p>Annulla ogni suono prodotto dal suo corpo.</p><p>■ Costo: gratuito</p><p>■ Sistema: passi, vestiti e piccoli urti diventano muti per chi è a portata d'orecchio, non per microfoni e altri apparecchi. I rumori fuori dal suo spazio personale, come una porta sbattuta o un oggetto lanciato, si sentono. Solo Percepire l'Invisibile può individuarlo dal suono.</p><p>■ Durata: una scena</p>"
+    },
+    "Unseen Passage": {
+      "name": "Passaggio Inosservato",
+      "description": "<p>Si muove restando invisibile.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: funziona in automatico se il vampiro non emana odori forti e non fa rumori più alti di un sussurro. Un osservatore può tirare per scoprirlo solo se qualcosa attira la sua attenzione; vale anche Percepire l'Invisibile. Il potere fallisce se in quel momento qualcuno lo sta guardando.</p><p>■ Durata: una scena o fino alla scoperta</p>"
+    },
+    "Ghost in the Machine": {
+      "name": "Alone nello Schermo",
+      "description": "<p>Estende Oscurazione agli apparecchi elettronici.</p><p>■ Costo: nessun costo aggiuntivo</p><p>■ Sistema: chi guarda in diretta su uno schermo subisce Oscurazione come se fosse presente. In foto e registrazioni l'immagine è sfocata: +3 alla Difficoltà per identificare il vampiro. Per eludere sorveglianza e contromisure automatiche il vampiro aggiunge tre dadi.</p><p>■ Durata: quella del potere usato</p>"
+    },
+    "Mask of a Thousand Faces": {
+      "name": "Maschera dei Mille Volti",
+      "description": "<p>Appare come uno sconosciuto qualunque, che è normale trovare lì.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: nessun tiro. Chi guarda vede un volto facile da dimenticare, dello stesso genere e di corporatura simile, con abiti adatti al luogo. Il vampiro può parlare e interagire, ma non inganna chi non si aspetta nessuno e non supera un controllo d'identità. Percepire l'Invisibile può svelarlo.</p><p>■ Durata: una scena</p>"
+    },
+    "Conceal": {
+      "name": "Occultamento",
+      "description": "<p>Nasconde un oggetto alla vista: chi passa lo ignora.</p><p>■ Amalgama: Auspex 3</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Intelligenza + Oscurazione</p><p>■ Sistema: il vampiro tocca l'oggetto e tira contro una Difficoltà da 2 (un anello in un cassetto) a 6 (una casa in mezzo a una piazza). Resta nascosto anche tutto ciò che contiene, per chi guarda da fuori. Non funziona su oggetti più grandi di una casa a due piani o che si muovono da soli. Chi ha Percepire l'Invisibile può scoprirlo con Prontezza + Auspex contro Intelligenza + Oscurazione.</p><p>■ Durata: una notte, più una per punto di margine</p>"
+    },
+    "Vanish": {
+      "name": "Svanire",
+      "description": "<p>Scompare anche mentre qualcuno lo guarda.</p><p>■ Prerequisito: Manto d'Ombre</p><p>■ Costo: quello del potere potenziato</p><p>■ Riserve di dadi: Prontezza + Oscurazione contro Prontezza + Allerta</p><p>■ Sistema: permette di attivare Manto d'Ombre e Passaggio Inosservato sotto osservazione diretta. Con una vittoria il mortale dubita di aver visto il vampiro, con una vittoria critica lo dimentica del tutto. La memoria dei vampiri non cambia, ma una vittoria nasconde comunque chi usa il potere. Una volta per scena.</p><p>■ Durata: quella del potere potenziato</p>"
+    },
+    "Cloak the Gathering": {
+      "name": "Ammantare le Moltitudini",
+      "description": "<p>Nasconde anche i compagni.</p><p>■ Costo: una Prova di Risveglio, oltre al costo del potere esteso</p><p>■ Sistema: il vampiro estende un proprio potere di Oscurazione a un numero di soggetti consenzienti pari alla sua Prontezza, più uno per ogni Prova di Risveglio aggiuntiva. Tutti contano come se lo usassero, con i suoi valori, e continuano a vedersi fra loro. Se viene scoperto un compagno, gli altri restano nascosti; se viene scoperto il vampiro, lo sono tutti.</p><p>■ Durata: quella del potere esteso</p>"
+    },
+    "Impostor's Guise": {
+      "name": "Guisa dell'Impostore",
+      "description": "<p>Assume l'aspetto di una persona precisa.</p><p>■ Prerequisito: Maschera dei Mille Volti</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Prontezza + Oscurazione, Persuasione + Espressività</p><p>■ Sistema: il vampiro studia il volto per almeno cinque minuti da più angolazioni, e per altri dieci voce e gesti. Può copiare solo aspetti umani. Il Narratore tira di nascosto Prontezza + Oscurazione (Difficoltà 4). Con un fallimento chi conosce bene la persona si accorge che qualcosa non va. Con una vittoria l'aspetto convince, ma per voce e modi serve Persuasione + Espressività. Con una vittoria critica l'imitazione è perfetta. Percepire l'Invisibile può svelarla.</p><p>■ Durata: una scena</p>"
+    },
+    "Lethal Body": {
+      "name": "Corpo Micidiale",
+      "description": "<p>Le mani nude strappano la carne e spezzano le ossa.</p><p>■ Costo: gratuito</p><p>■ Sistema: se il vampiro lo desidera, i suoi attacchi disarmati infliggono ai mortali danni Aggravati alla Salute. Ignorano anche un livello di armatura per ogni pallino di Potenza.</p><p>■ Durata: passiva</p>"
+    },
+    "Soaring Leap": {
+      "name": "Salto Sovraumano",
+      "description": "<p>Salta molto più in alto e più lontano di un mortale.</p><p>■ Costo: gratuito</p><p>■ Sistema: senza rincorsa il vampiro salta in verticale fino a tre metri per pallino di Potenza e in orizzontale fino a cinque metri per pallino.</p><p>■ Durata: passiva</p>"
+    },
+    "Prowess": {
+      "name": "Prodezza",
+      "description": "<p>Attinge dal Sangue una forza enorme.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il vampiro aggiunge i pallini di Potenza ai danni disarmati e alle prove di Forza.</p><p>■ Durata: una scena</p>"
+    },
+    "Brutal Feed": {
+      "name": "Nutrizione Brutale",
+      "description": "<p>Prosciuga la vittima in pochi secondi, straziandola.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro può svuotare un umano di solito in un solo turno. Ogni punto di Fame placato infligge alla vittima 1 danno Aggravato alla Salute, Superficiale se è un vampiro. In combattimento segue un attacco riuscito di Rissa con le zanne: prima si applica il danno del morso, poi quello del potere. L'armatura non protegge. Il Narratore può assegnare Macchie.</p><p>■ Durata: un pasto</p>"
+    },
+    "Spark of Rage": {
+      "name": "Scintilla di Collera",
+      "description": "<p>Accende la rabbia di chi gli sta intorno.</p><p>■ Amalgama: Ascendente 3</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Persuasione + Potenza</p><p>■ Sistema: il vampiro aggiunge i pallini di Potenza ai tiri per incitare alla violenza una persona o una folla. Contro un altro vampiro tira Persuasione + Potenza contro Autocontrollo + Intelligenza: con una vittoria il bersaglio deve resistere a una frenesia da rabbia (Difficoltà 3). Una folla inferocita può rivoltarsi contro chi la aizza.</p><p>■ Durata: una scena</p>"
+    },
+    "Uncanny Grip": {
+      "name": "Stretta Prodigiosa",
+      "description": "<p>Affonda le dita in quasi ogni superficie per arrampicarsi o restare appeso.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il vampiro riesce in automatico a scalare superfici non metalliche e può restare appeso a pareti e soffitti, con i piedi solo se è scalzo. Il vetro sottile può rompersi. A Potenza 5 il Narratore può consentire anche metalli teneri come rame e bronzo. Le tracce si notano con Intelligenza + Investigare (Difficoltà 2), sul vetro senza tiro.</p><p>■ Durata: una scena</p>"
+    },
+    "Draught of Might": {
+      "name": "Sorso della Possanza",
+      "description": "<p>Chi beve il suo Sangue ne condivide la Potenza.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: chi beve direttamente dal vampiro una quantità di Sangue pari a una Prova di Risveglio ottiene metà dei suoi pallini di Potenza (per difetto) e gli stessi poteri fino a quel livello.</p><p>■ Durata: una notte; per i vampiri, fino al pasto successivo o a Fame 5</p>"
+    },
+    "Earthshock": {
+      "name": "Scossa Tellurica",
+      "description": "<p>Colpisce il terreno e crea un'onda d'urto.</p><p>■ Costo: due Prove di Risveglio</p><p>■ Sistema: chiunque si trovi entro cinque metri tira Destrezza + Atletica (Difficoltà 3). Chi era preparato migliora il risultato di un grado. Il colpo rompe pavimenti, mobili e specchi; ai piani superiori il pavimento può cedere. Una volta per scena.</p><p>◻ Vittoria critica: nessun effetto.</p><p>◻ Vittoria: perde l'equilibrio e l'azione in corso.</p><p>◻ Fallimento: cade a terra, perde l'azione in corso e impiega un turno per rialzarsi.</p><p>■ Durata: un utilizzo</p>"
+    },
+    "Fist of Caine": {
+      "name": "Pugno di Caino",
+      "description": "<p>A mani nude smembra mortali e vampiri.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: con Rissa il vampiro infligge danni Aggravati alla Salute sia ai mortali sia alle creature soprannaturali.</p><p>■ Durata: una scena</p>"
+    },
+    "Awe": {
+      "name": "Soggezione",
+      "description": "<p>Attira l'attenzione di tutti e rende convincente ciò che dice.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Persuasione + Ascendente contro Autocontrollo + Intelligenza</p><p>■ Sistema: il vampiro aggiunge i pallini di Ascendente ai tiri di Convincere o Espressività e, a discrezione del Narratore, ad altri tiri di Carisma. Chi si accorge dell'influsso può resistere con il confronto: una vittoria lo libera per una scena, una vittoria critica per tutta la notte. Finito l'effetto, le vittime tornano alle opinioni di prima.</p><p>■ Durata: una scena o fino all'interruzione volontaria</p>"
+    },
+    "Daunt": {
+      "name": "Spaventare",
+      "description": "<p>Emana una minaccia che tiene lontani tutti.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro aggiunge i pallini di Ascendente ai tiri di Intimidire. Per attaccarlo serve un tiro di Fermezza + Autocontrollo (Difficoltà 2). Non si può usare insieme a Soggezione.</p><p>■ Durata: una scena o fino all'interruzione volontaria</p>"
+    },
+    "Lingering Kiss": {
+      "name": "Bacio Vincolante",
+      "description": "<p>Il suo morso crea dipendenza nei mortali.</p><p>■ Costo: gratuito</p><p>■ Sistema: a ogni pasto il vampiro sceglie se usarlo. In seguito aggiunge i pallini di Ascendente alle riserve basate su Carisma contro la vittima. Ogni settimana la vittima può resistere con un tiro di Volontà (Difficoltà pari ad Ascendente): tre vittorie in settimane consecutive o una sola vittoria critica la liberano. La dipendenza può portare ad anemia, autolesionismo e morte.</p><p>■ Durata: finché la vittima non se ne libera</p>"
+    },
+    "Dread Gaze": {
+      "name": "Sguardo Terrificante",
+      "description": "<p>Mostra per un attimo la propria natura e scatena il terrore.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Carisma + Ascendente contro Autocontrollo + Fermezza</p><p>■ Sistema: il vampiro scopre le zanne e tira il confronto contro un solo bersaglio.</p><p>◻ Fallimento: un mortale indietreggia e per un turno può solo difendersi. Nessun effetto sui vampiri.</p><p>◻ Vittoria: un mortale fugge. Un vampiro per un turno può solo difendersi, a meno che spenda Volontà pari al margine (minimo uno).</p><p>◻ Vittoria critica: un mortale resta paralizzato o si rannicchia a terra. Un vampiro deve resistere a una frenesia da paura (Difficoltà 3) e, anche se ci riesce, subisce l'effetto della vittoria.</p><p>■ Durata: un turno</p>"
+    },
+    "Entrancement": {
+      "name": "Incanto",
+      "description": "<p>Fa innamorare di sé una persona.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Carisma + Ascendente contro Autocontrollo + Prontezza</p><p>■ Sistema: basta attirare l'attenzione del soggetto e vincere il confronto. Il vampiro aggiunge i pallini di Ascendente alle riserve Sociali contro di lui. L'effetto si può rinnovare, ma un fallimento lo interrompe e rende il soggetto immune per il resto della notte. Richieste che danneggiano il soggetto o i suoi cari, o che violano i suoi Precetti, falliscono e impongono un nuovo confronto per non perdere l'Incanto.</p><p>■ Durata: un'ora, più una per punto di margine</p>"
+    },
+    "Irresistible Voice": {
+      "name": "Voce Irresistibile",
+      "description": "<p>Gli basta la voce per usare Dominazione.</p><p>■ Amalgama: Dominazione 1</p><p>■ Costo: nessun costo aggiuntivo</p><p>■ Sistema: non serve più il contatto visivo per usare i poteri di Dominazione: è sufficiente che il bersaglio senta la voce. Non funziona attraverso telefoni, televisione, citofoni e altri mezzi elettronici.</p><p>■ Durata: passiva</p>"
+    },
+    "Summon": {
+      "name": "Convocazione",
+      "description": "<p>Chiama a sé una persona, ovunque si trovi.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Riserve di dadi: Persuasione + Ascendente contro Autocontrollo + Intelligenza</p><p>■ Sistema: il bersaglio deve aver già subito Soggezione, Incanto o Maestà, oppure aver bevuto almeno una volta il Sangue del vampiro. Dopo cinque minuti di concentrazione si tira il confronto. Con una vittoria il bersaglio sente il richiamo, sa chi lo chiama e dove si trova, ma può ignorarlo; con una vittoria critica arriva il prima possibile. In nessun caso si mette in pericolo o si rovina per farlo. Si può ripetere ogni notte.</p><p>■ Durata: una notte</p>"
+    },
+    "Majesty": {
+      "name": "Maestà",
+      "description": "<p>Nessuno riesce ad agire contro di lui.</p><p>■ Costo: due Prove di Risveglio</p><p>■ Riserve di dadi: Carisma + Ascendente contro Autocontrollo + Fermezza</p><p>■ Sistema: chi è presente può solo fissarlo o abbassare lo sguardo. Per agire contro il vampiro, tranne che per salvarsi la vita, bisogna vincere il confronto: una vittoria concede un turno di libertà più uno per punto di margine, una vittoria critica libera per tutta la scena.</p><p>■ Durata: una scena</p>"
+    },
+    "Star Magnetism": {
+      "name": "Magnetismo da Star",
+      "description": "<p>Il suo fascino passa anche attraverso schermi e telefoni.</p><p>■ Costo: una Prova di Risveglio aggiuntiva</p><p>■ Sistema: Soggezione, Spaventare e Incanto funzionano anche in diretta, in video o al telefono, non nelle registrazioni. Per Incanto bisogna pronunciare con chiarezza il nome della vittima, perché colpisce una persona sola.</p><p>■ Durata: quella del potere usato</p>"
+    },
+    "Eyes of the Beast": {
+      "name": "Occhi della Bestia",
+      "description": "<p>Gli occhi brillano di rosso e vedono nel buio totale.</p><p>■ Costo: gratuito</p><p>■ Sistema: il vampiro ignora le penalità alla vista dovute all'oscurità, anche soprannaturale. Finché il potere è attivo aggiunge due dadi ai tiri di Intimidire contro i mortali.</p><p>■ Durata: finché lo desidera</p>"
+    },
+    "Weight of the Feather": {
+      "name": "Levità della Piuma",
+      "description": "<p>Diventa quasi privo di peso.</p><p>■ Costo: gratuito</p><p>■ Riserve di dadi: Prontezza + Sopravvivenza</p><p>■ Sistema: nessun tiro se il vampiro ha il tempo di prepararsi; come reazione, per esempio in una caduta, serve un tiro a Difficoltà 3. Il vampiro è immune ai danni da caduta, urto o lancio e, a discrezione del Narratore, non fa scattare i sensori di pressione. Non serve a saltare più lontano.</p><p>■ Durata: finché lo desidera</p>"
+    },
+    "Feral Weapons": {
+      "name": "Armi Ferine",
+      "description": "<p>Le unghie diventano artigli, o le zanne si allungano come lame.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: il vampiro aggiunge +2 ai danni di Rissa e infligge ai mortali danni Aggravati alla Salute. I danni Superficiali delle Armi Ferine non vengono dimezzati.</p><p>■ Durata: una scena</p>"
+    },
+    "Earth Meld": {
+      "name": "Fusione con la Terra",
+      "description": "<p>Sprofonda nel terreno e vi riposa al sicuro.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: nessun tiro, ma serve una superficie naturale come roccia, terra o erba, non asfalto o cemento. La fusione richiede un turno e gli oggetti trasportati restano in superficie. Nella terra il vampiro percepisce ciò che accade intorno, tranne durante il sonno diurno, quando può svegliarsi solo secondo le regole normali. Se non è in torpore, riemerge la notte successiva.</p><p>■ Durata: un giorno o più, o finché non viene disturbato</p>"
+    },
+    "Shapechange": {
+      "name": "Forma Bestiale",
+      "description": "<p>Si trasforma in un animale di taglia simile alla propria.</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: nessun tiro. La trasformazione occupa un turno intero. L'animale è sempre dello stesso tipo, di solito un lupo, a volte un grande felino o un serpente gigante. Il vampiro ne assume Attributi Fisici, sensi, Abilità e limiti nella comunicazione e nell'uso degli oggetti. Le altre Discipline sono a discrezione del Narratore: di norma vanno bene Animalità, Auspex, Potenza, Proteide, Robustezza e Velocità, mentre la Stregoneria del Sangue è esclusa.</p><p>■ Durata: una scena o fino all'interruzione volontaria</p>"
+    },
+    "Metamorphosis": {
+      "name": "Metamorfosi",
+      "description": "<p>Ottiene una seconda forma animale, anche di taglia diversa.</p><p>■ Prerequisito: Forma Bestiale</p><p>■ Costo: una Prova di Risveglio</p><p>■ Sistema: come Forma Bestiale. Le forme più comuni sono pipistrelli, ratti, serpenti e insetti molto grandi.</p><p>■ Durata: una scena o fino all'interruzione volontaria</p>"
+    },
+    "Mist Form": {
+      "name": "Forma di Nebbia",
+      "description": "<p>Si dissolve in una nube di nebbia.</p><p>■ Costo: da una a tre Prove di Risveglio</p><p>■ Sistema: nessun tiro. La trasformazione richiede tre turni, uno in meno per ogni Prova di Risveglio aggiuntiva. La nube si muove a passo d'uomo, passa per tubi e fessure e nessuna forza naturale può disperderla. Il vampiro percepisce ciò che ha intorno, ma non può parlare né stabilire un contatto visivo; può usare solo le Discipline che non richiedono un corpo. Lo feriscono soltanto sole, fuoco e attacchi soprannaturali immateriali.</p><p>■ Durata: una scena o fino all'interruzione volontaria</p>"
+    },
+    "The Unfettered Heart": {
+      "name": "Sciogliere le Catene del Cuore",
+      "description": "<p>Il cuore si sposta liberamente nel petto.</p><p>■ Costo: gratuito</p><p>■ Sistema: fuori dal combattimento la Difficoltà per impalettare il vampiro aumenta di 3. In Mischia il paletto raggiunge il cuore solo con una vittoria critica. Anche da impalettato, una volta all'ora può fare una Prova di Risveglio e tirare Forza + Fermezza (Difficoltà 5) per espellere il paletto, ma non a Fame 5.</p><p>■ Durata: passiva</p>"
+    },
+    "Blood Walk": {
+      "name": "Cammino del Sangue",
+      "description": "<p>Approfondisce Assaggio del Sangue su un soggetto vampiro.</p><p>■ Ingredienti: una coppa d'argento piena del Sangue del soggetto (quanto una Prova di Risveglio)</p><p>■ Esecuzione: il vampiro mescola il proprio Sangue a quello del soggetto e recita una formula sulla coppa per circa un'ora.</p><p>■ Sistema: una vittoria nel tiro di Rituale rivela generazione e nome del soggetto e il nome del suo sire. Una vittoria critica rivela anche i Legami di Sangue attivi, da reggente o da asservito.</p>"
+    },
+    "Clinging of The Insect": {
+      "name": "Passo dell'Insetto",
+      "description": "<p>Si arrampica sulle pareti come un ragno.</p><p>■ Ingredienti: un ragno vivo</p><p>■ Esecuzione: il vampiro schiaccia il ragno in una fiala del proprio Sangue e beve la miscela, che non placa la Fame. Il Rituale ha effetto solo su di lui.</p><p>■ Sistema: una vittoria permette di aderire a pareti e soffitti per una scena, una vittoria critica per tutta la notte. Servono mani e piedi a contatto con la superficie e ci si muove a circa metà della velocità normale.</p>"
+    },
+    "Craft Bloodstone": {
+      "name": "Pietra Ematica",
+      "description": "<p>Crea un localizzatore magico di cui conosce sempre direzione e distanza.</p><p>■ Ingredienti: un sassolino di minerale di ferro o una piccola calamita, e un litro di sangue qualsiasi in una ciotola d'argento</p><p>■ Esecuzione: il vampiro versa il proprio Sangue nella ciotola e recita un canto per un'ora, per tre notti di seguito. La pietra assorbe il sangue.</p><p>■ Sistema: il tiro di Rituale si fa alla fine della terza notte. Con una vittoria il vampiro percepisce senza errore dove si trova la pietra, per una settimana o finché non viene distrutta. Può seguire un numero di pietre pari alla sua Fermezza.</p>"
+    },
+    "Wake With Evening's Freshness": {
+      "name": "Risveglio con la Freschezza della Sera",
+      "description": "<p>Si sveglia di giorno al primo segno di pericolo.</p><p>■ Ingredienti: ossa e piume bruciate di un gallo</p><p>■ Esecuzione: prima dell'alba il vampiro mescola le ceneri al proprio Sangue e traccia un cerchio intorno al giaciglio.</p><p>■ Sistema: il tiro di Rituale si fa solo quando arriva un pericolo vero. Con una vittoria il vampiro si sveglia e per la scena ignora le penalità per restare sveglio di giorno; con una vittoria critica l'effetto dura fino all'alba successiva.</p>"
+    },
+    "Ward Against Ghouls": {
+      "name": "Protezione dai Ghoul",
+      "description": "<p>Protegge un oggetto dal contatto dei ghoul. Segue le regole generali delle Protezioni (p. 275).</p><p>■ Ingredienti: solo il Sangue del vampiro</p>"
+    },
+    "Communicate with Kindred Sire": {
+      "name": "Comunicare con il Sire",
+      "description": "<p>Apre un contatto mentale a distanza con il proprio sire.</p><p>■ Ingredienti: un oggetto appartenuto al sire e una ciotola d'argento piena d'acqua limpida</p><p>■ Esecuzione: il vampiro immerge l'oggetto, fa gocciolare il proprio Sangue nell'acqua e si concentra sull'ultimo ricordo del sire per un massimo di 30 minuti.</p><p>■ Sistema: il tiro di Rituale si fa dopo 15 minuti. Con una vittoria, trascorsi altri 15 minuti, i due comunicano in silenzio per dieci minuti; con una vittoria critica il contatto è immediato. Un disturbo serio da una delle due parti lo interrompe.</p>"
+    },
+    "Eyes of Babel": {
+      "name": "Occhi di Babele",
+      "description": "<p>Mangiando lingua e occhio di una persona, ne apprende le lingue.</p><p>■ Ingredienti: un occhio e la lingua di una persona, freschi</p><p>■ Esecuzione: il vampiro li strappa alla vittima, li mastica e li inghiotte. Con ogni probabilità riceve una Macchia.</p><p>■ Sistema: con una vittoria sa leggere e parlare per una settimana tutte le lingue della vittima, allo stesso livello. Con una vittoria critica l'effetto dura un mese.</p>"
+    },
+    "Illuminate the Trail of Prey": {
+      "name": "Illuminare le Tracce della Preda",
+      "description": "<p>Rivela, solo ai suoi occhi, il percorso di una persona come una scia luminosa.</p><p>■ Ingredienti: un nastro di raso bianco</p><p>■ Esecuzione: il vampiro imbeve il nastro del proprio Sangue e gli dà fuoco.</p><p>■ Sistema: con una vittoria il nastro brucia e appare il percorso del bersaglio nelle ultime 24 ore. Il vampiro deve conoscerne il volto. Per seguirlo tira Intelligenza + Sopravvivenza (Difficoltà 6 meno il margine del Rituale). La scia resta visibile per tutta la notte, per due con una vittoria critica.</p>"
+    },
+    "Truth of Blood": {
+      "name": "Verità di Sangue",
+      "description": "<p>Una pozione che distingue la verità dalle menzogne.</p><p>■ Ingredienti: circa mezzo litro di sangue del soggetto</p><p>■ Esecuzione: il vampiro mescola il proprio Sangue a quello del soggetto in un recipiente in cui possa immergere un dito.</p><p>■ Sistema: al posto del tiro di Rituale, per ogni affermazione del soggetto il vampiro tira Fermezza + Stregoneria del Sangue contro Autocontrollo + Occulto. Con una vittoria sa se è vera, per quanto ne sa il soggetto; con una vittoria critica quest'ultimo aggiunge altri dettagli senza volerlo. Il primo confronto perso chiude il Rituale. Non recupera ricordi cancellati o alterati, per esempio da Annebbiare la Mente. A fine scena la miscela diventa cenere.</p>"
+    },
+    "Ward Against Spirits": {
+      "name": "Protezione dagli Spiriti",
+      "description": "<p>Protegge un oggetto da spettri, fantasmi e spiriti elementali: l'effetto scatta se tentano di manipolarlo o attraversarlo. Segue le regole generali delle Protezioni (p. 275).</p><p>■ Ingredienti: una manciata di sale (in alcune versioni, polvere di mattone) mescolata al Sangue</p>"
+    },
+    "Warding Circle Against Ghouls": {
+      "name": "Cerchio di Protezione dai Ghoul",
+      "description": "<p>Traccia a terra un cerchio che impedisce il passaggio ai ghoul. Segue le regole generali dei Cerchi di Protezione (p. 275).</p><p>■ Ingredienti: il cerchio si traccia con un osso umano intinto nel Sangue</p>"
+    },
+    "Dagon's Call": {
+      "name": "Richiamo di Dagon",
+      "description": "<p>Fa scoppiare da lontano i vasi sanguigni della vittima.</p><p>■ Ingredienti: un pugnale cerimoniale intarsiato d'oro</p><p>■ Esecuzione: la vittima dev'essere entrata in contatto con il Sangue del vampiro; basta una goccia sulla pelle. Dopo almeno un'ora ed entro una settimana, il vampiro si ferisce con il pugnale e versa il proprio Sangue a terra.</p><p>■ Sistema: Fermezza + Stregoneria del Sangue contro Costituzione + Fermezza. Ogni punto di margine infligge 1 danno: Aggravato ai mortali, Superficiale ai vampiri. Si può ripetere altre due volte, ognuna con una nuova Prova di Risveglio.</p>"
+    },
+    "Deflection of Wooden Doom": {
+      "name": "Deviazione della Maledizione Lignea",
+      "description": "<p>Il primo paletto diretto al cuore va in frantumi.</p><p>■ Ingredienti: schegge o trucioli di legno</p><p>■ Esecuzione: il vampiro mescola i trucioli al proprio Sangue, si traccia intorno un cerchio e vi medita per un'ora. Alla fine si mette una scheggia sotto la lingua.</p><p>■ Sistema: il tiro di Rituale si fa quando qualcuno tenta davvero di impalettarlo. Con una vittoria il paletto si spezza al contatto; con una vittoria critica le schegge accecano l'aggressore per due turni. La protezione dura fino a fine notte o finché il vampiro tiene la scheggia sotto la lingua.</p>"
+    },
+    "Essence of Air": {
+      "name": "Essenza dell'Aria",
+      "description": "<p>Una pozione che permette di volare per breve tempo.</p><p>■ Ingredienti: foglie e bacche di belladonna</p><p>■ Esecuzione: il vampiro lascia la belladonna in infusione nel proprio Sangue e fa ridurre il liquido su un braciere, recitando le formule.</p><p>■ Sistema: il tiro di Rituale si fa durante la preparazione e il vampiro sa se è riuscito; una vittoria critica produce due dosi. La pozione resta efficace per una notte e funziona solo su chi l'ha preparata, che per una scena vola o fluttua alla velocità di corsa. Può portare il peso di una persona, scendendo a passo d'uomo. Per sollevare chi si oppone, o per tirare a terra chi vola, si confrontano Forza + Stregoneria del Sangue e Forza + Atletica.</p>"
+    },
+    "Firewalker": {
+      "name": "Camminare nel Fuoco",
+      "description": "<p>Un Rituale doloroso che protegge dal fuoco.</p><p>■ Ingredienti: la punta di un dito del vampiro</p><p>■ Esecuzione: il vampiro si taglia la punta di un dito e la brucia con il proprio Sangue in una coppa d'oro.</p><p>■ Sistema: per tagliarsi il dito serve un tiro di Costituzione + Fermezza (Difficoltà 3). Con una vittoria nel tiro di Rituale i danni da fuoco sono dimezzati per il resto della notte. Si può proteggere anche un altro, ma il dito è sempre quello del vampiro. La mutilazione non conta come danno e guarisce durante il sonno diurno.</p>"
+    },
+    "Ward Against Lupines": {
+      "name": "Protezione dai Lupini",
+      "description": "<p>Protegge un oggetto dal contatto dei lupi mannari, in qualsiasi forma. Segue le regole generali delle Protezioni (p. 275).</p><p>■ Ingredienti: una manciata di polvere d'argento mescolata al Sangue</p>"
+    },
+    "Warding Circle Against Spirits": {
+      "name": "Cerchio di Protezione dagli Spiriti",
+      "description": "<p>Traccia a terra un cerchio che impedisce il passaggio agli spiriti. Segue le regole generali dei Cerchi di Protezione (p. 275).</p><p>Un occultista umano potrebbe ricostruirne una versione con Intelligenza + Occulto (Difficoltà 6), ma non potrebbe usarla senza vitae o un altro aiuto soprannaturale.</p><p>■ Ingredienti: il cerchio si traccia con un coltello di ferro intinto in sale e Sangue</p>"
+    },
+    "Defense of The Sacred Haven": {
+      "name": "Difesa del Rifugio Consacrato",
+      "description": "<p>Avvolge il rifugio in un'oscurità che respinge il sole.</p><p>■ Ingredienti: solo il Sangue del vampiro</p><p>■ Esecuzione: il vampiro traccia sigilli intorno alla zona, soprattutto su porte e finestre, per almeno un'ora. La zona può avere un raggio massimo di sei metri.</p><p>■ Sistema: il tiro di Rituale si fa al sorgere del sole. Con una vittoria un'ombra copre la zona, chiude la vista verso l'esterno e annulla i danni del sole; con una vittoria critica chi è dentro intravede l'esterno. Dura tutto il giorno, ma finisce subito se il vampiro esce dalla zona.</p>"
+    },
+    "Eyes of The Nighthawk": {
+      "name": "Occhi del Falco Notturno",
+      "description": "<p>Guida un uccello carnivoro e vede attraverso i suoi occhi.</p><p>■ Ingredienti: gli occhi dell'uccello, presi alla fine del Rituale</p><p>■ Esecuzione: il vampiro nutre l'uccello con il proprio Sangue ed entra in trance.</p><p>■ Sistema: con una vittoria controlla il volo e vede con gli occhi dell'uccello, senza limiti di distanza; con una vittoria critica può fargli compiere azioni semplici, come raccogliere oggetti. Può usare attraverso di lui quasi tutte le Discipline non fisiche, anche Dominazione se ha un modo per comunicare senza parlare, come Telepatia. Se a fine notte non cava gli occhi all'uccello, resta cieco per tre notti.</p>"
+    },
+    "Incorporeal Passage": {
+      "name": "Passaggio Incorporeo",
+      "description": "<p>Diventa incorporeo e attraversa gli oggetti.</p><p>■ Ingredienti: uno specchio</p><p>■ Esecuzione: il vampiro versa il proprio Sangue sullo specchio, recita la formula e lo rompe.</p><p>■ Sistema: con una vittoria resta incorporeo finché tiene in mano una scheggia, al massimo per una scena. Si vede e si sente, ma non può toccare nulla né usare il Risveglio del Sangue. Lo feriscono soltanto fuoco, sole, armi e Rituali capaci di colpire gli spiriti. Attraversa i solidi solo in linea retta. Se torna materiale dentro un oggetto, il Narratore decide le conseguenze, che possono arrivare alla distruzione.</p>"
+    },
+    "Ward Against Cainites": {
+      "name": "Protezione dai Cainiti",
+      "description": "<p>Protegge un oggetto dal contatto di tutti i vampiri, tranne chi l'ha creata. Segue le regole generali delle Protezioni (p. 275).</p><p>Chi la esamina con Auspex può leggervi il nome dell'autore vincendo un confronto di Intelligenza + Auspex contro Intelligenza + Stregoneria del Sangue.</p><p>■ Ingredienti: cenere calda di un fuoco ancora acceso. Il vampiro rischia una frenesia da paura; se vi cede, per quella notte non può creare la Protezione.</p>"
+    },
+    "Warding Circle Against Lupines": {
+      "name": "Cerchio di Protezione dai Lupini",
+      "description": "<p>Traccia a terra un cerchio che impedisce il passaggio ai lupi mannari. Segue le regole generali dei Cerchi di Protezione (p. 275).</p><p>■ Ingredienti: il cerchio si traccia con un coltello d'argento intinto in aconito e Sangue</p>"
+    },
+    "Escape to True Sanctuary": {
+      "name": "Fuga Verso un Vero Rifugio",
+      "description": "<p>Due cerchi mistici collegano due luoghi, a qualsiasi distanza.</p><p>■ Ingredienti: due cerchi bruciati nel terreno, di circa un metro di diametro</p><p>■ Esecuzione: il vampiro brucia i cerchi con una fiamma viva e li consacra uno per volta: due ore di canti e due Prove di Risveglio a notte, per tre notti di seguito ciascuno. In tutto servono dodici Prove di Risveglio.</p><p>■ Sistema: il vampiro entra nel cerchio di partenza, si concentra per un turno e fa il tiro di Rituale; può tentare una volta per scena. Con una vittoria riappare subito nel cerchio di arrivo. Il viaggio è a senso unico. Può portare con sé una persona o oggetti dello stesso peso. I cerchi vanno tracciati a terra o sul pavimento di un edificio, mai su un veicolo. Se uno viene danneggiato, entrambi smettono di funzionare. Si può avere una sola coppia attiva.</p>"
+    },
+    "Heart of Stone": {
+      "name": "Cuore di Pietra",
+      "description": "<p>Il cuore diventa di pietra, e con lui le emozioni.</p><p>■ Ingredienti: una lastra di pietra e una candela di cera imbevuta del Sangue del vampiro</p><p>■ Esecuzione: il vampiro si stende sulla lastra con la candela accesa sul petto finché non si consuma, nel corso di una notte. La fiamma infligge 1 danno Aggravato e impone un tiro contro la frenesia da paura (Difficoltà 3); se fallisce, il Rituale si interrompe. Altrimenti si fa il tiro di Rituale, e una vittoria critica guarisce quel danno.</p><p>■ Sistema: i paletti non penetrano il cuore. Il vampiro toglie tre dadi dai tiri di Rimorso e dai tiri Sociali attivi, tranne Intimidire e Dominazione. Non può usare Ascendente, ma aggiunge tre dadi per resistervi. L'effetto dura finché non ripete il Rituale per annullarlo.</p>"
+    },
+    "Shaft of Belated Dissolution": {
+      "name": "Verga dell'Inesorabile Dissoluzione",
+      "description": "<p>Un paletto che cerca il cuore del vampiro e lo distrugge.</p><p>■ Ingredienti: un paletto di sorbo selvatico inciso con rune</p><p>■ Esecuzione: per cinque ore il vampiro annerisce il paletto su un fuoco di quercia, lo imbeve del proprio Sangue (due Prove di Risveglio) e recita le formule.</p><p>■ Sistema: chiunque lo usi aggiunge tre dadi ai tentativi di impalettare. Con un margine di cinque o più, il bersaglio diventa polvere in un turno. Se il colpo va a segno con un margine inferiore, la punta si spezza nella ferita e avanza verso il cuore in ore o notti: se nessuno la estrae, è Morte Ultima. Per toglierla serve un'altra persona con Destrezza + Medicina (Difficoltà 6) e fino a quattro ore di intervento, oppure l'amputazione dell'arto, se la scheggia non ha già raggiunto il torso.</p>"
+    },
+    "Warding Circle Against Cainites": {
+      "name": "Cerchio di Protezione dai Cainiti",
+      "description": "<p>Traccia a terra un cerchio che impedisce il passaggio ai vampiri. Segue le regole generali dei Cerchi di Protezione (p. 275).</p><p>■ Ingredienti: il cerchio si traccia con una bacchetta di sorbo selvatico intinta nel Sangue e nella cenere di un fuoco ancora acceso</p>"
+    },
+    "Far Reach": {
+      "name": "Portata Remota",
+      "description": "<p>Afferra, solleva e spinge oggetti o persone con la mente.</p><p>■ Ingredienti: Sangue dell'alchimista, sangue umano collerico, fibre di nylon fuse, una calamita da frigo grattugiata o strani nootropi comprati in rete</p><p>■ Costo di attivazione: una Prova di Risveglio</p><p>■ Riserve di dadi: Fermezza + Alchimia contro Forza + Atletica</p><p>■ Sistema: agisce su un bersaglio visibile, sotto i 100 kg ed entro 10 metri. Gli urti non feriscono, ma si possono manovrare coltelli e piccoli attrezzi con Fermezza + Alchimia e una penalità di due dadi; un coltello usato così infligge un solo danno extra. Contro chi resiste serve il confronto: con una vittoria l'alchimista attira la vittima a sé, oppure la scaglia a un metro per punto di margine, infliggendo altrettanti danni Superficiali e gettandola a terra. Tenere qualcosa sospeso richiede ogni turno Fermezza + Alchimia (Difficoltà 3). I movimenti di precisione richiedono Prontezza + Alchimia.</p><p>■ Durata: un turno, salvo mantenimento</p>"
+    },
+    "Haze": {
+      "name": "Foschia",
+      "description": "<p>Una nebbia segue l'alchimista e ne confonde i contorni.</p><p>■ Ingredienti: Sangue dell'alchimista, sangue umano flemmatico, e ghiaccio secco, fumo di sigaro o gas di scarico</p><p>■ Costo di attivazione: una Prova di Risveglio</p><p>■ Sistema: chi cerca di identificare l'alchimista o di colpirlo a distanza subisce una penalità di due dadi. Con un'altra Prova di Risveglio la nube copre un gruppo fino a cinque persone.</p><p>■ Durata: una scena o fino all'interruzione volontaria</p>"
+    },
+    "Profane Hieros Gamos": {
+      "name": "Ierogamia Profana",
+      "description": "<p>Trasforma il corpo dell'alchimista secondo il genere desiderato.</p><p>■ Ingredienti: Sangue dell'alchimista e sangue di cinque persone diverse che si identificano pienamente nel genere desiderato</p><p>■ Sistema: la formula richiede una mutilazione rituale prima del sonno diurno. Al risveglio il corpo corrisponde al genere scelto, come se fosse sempre stato così. Con una variante si può ottenere qualsiasi configurazione, anche agender.</p><p>■ Durata: permanente, finché non si ripete la formula</p>"
+    },
+    "Envelop": {
+      "name": "Avviluppare",
+      "description": "<p>Una nebbia si stringe intorno alla vittima, la acceca e può soffocarla.</p><p>■ Ingredienti: Sangue dell'alchimista, sangue umano melanconico e flemmatico, clorato di potassio, smog o gas halon</p><p>■ Costo di attivazione: una Prova di Risveglio</p><p>■ Riserve di dadi: Prontezza + Alchimia contro Costituzione + Sopravvivenza</p><p>■ Sistema: il bersaglio, che dev'essere visibile, perde tre dadi dai tiri di percezione visiva e dagli attacchi a distanza. L'alchimista può anche tentare di soffocare un mortale con il confronto: con una vittoria la vittima può solo tossire, con una vittoria critica perde i sensi. Un solo bersaglio alla volta.</p><p>■ Durata: fino a fine scena o all'interruzione volontaria</p>"
+    },
+    "Defractionate": {
+      "name": "Defrazionamento",
+      "description": "<p>Un elisir che ridà freschezza al sangue frazionato.</p><p>■ Ingredienti: Sangue dell'alchimista, sangue umano sanguigno e melanconico, pochi ml di sangue umano 0 negativo, spinaci ammuffiti, caffè nero bollente, ottanoato di sodio</p><p>■ Sistema: ogni successo nel tiro di distillazione produce elisir per una sacca di sangue, che placa 1 Fame a qualsiasi vampiro, anche senza Stomaco di Ferro.</p><p>Athanor Corporis: l'alchimista può attingere alla propria vena una volta per notte, fino al pasto successivo o a Fame 5, senza ripagare la distillazione.</p><p>Calcinatio: se la vena sopravvive, si può attingere di nuovo dopo una settimana senza ripagare la distillazione. Ogni volta subisce 3 danni Aggravati.</p>"
+    },
+    "Airborne Momentum": {
+      "name": "Slancio Librato",
+      "description": "<p>L'alchimista si solleva da terra e vola.</p><p>■ Ingredienti: Sangue dell'alchimista, sangue umano collerico e sanguigno, champagne, sangue di uccello, elio, scopolamina o estratto di belladonna</p><p>■ Costo di attivazione: una Prova di Risveglio</p><p>■ Riserve di dadi: Forza + Alchimia contro Forza + Atletica (se il bersaglio resiste)</p><p>■ Sistema: solo l'alchimista può volare o fluttuare, alla velocità di corsa. Può portare il peso di una persona, scendendo a passo d'uomo. Per sollevare chi si oppone, o per tirare a terra chi vola, si tira il confronto.</p><p>■ Durata: una scena</p>"
+    },
+    "Awaken the Sleeper": {
+      "name": "Svegliare il Dormiente",
+      "description": "<p>Un elisir che, unito a sangue umano, risveglia un vampiro dal torpore.</p><p>■ Ingredienti: Sangue dell'alchimista, sangue umano collerico o sanguigno, adrenalina, carbonato d'ammonio, corno di cervo, caffeina o benzedrina, melatonina</p><p>■ Sistema: l'elisir risveglia un vampiro con Potenza del Sangue pari o inferiore ai successi oltre il secondo nel tiro di distillazione. Per esempio, 5 successi risvegliano un vampiro con Potenza del Sangue 3 o meno.</p><p>Athanor Corporis: l'alchimista può attingere alla propria vena una volta per notte, fino al pasto successivo o a Fame 5, senza ripagare la distillazione.</p><p>Calcinatio: se la vena sopravvive, si può attingere di nuovo dopo una settimana senza ripagare la distillazione. Ogni volta subisce 5 danni Aggravati. Il sangue della vena si può anche dare direttamente al dormiente.</p>"
+    }
+  }
+}

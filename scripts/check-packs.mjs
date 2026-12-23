@@ -26,6 +26,10 @@ for (const pack of manifest.packs) {
   await db.close();
   const folders = new Map(docs.filter(d => !d.system).map(d => [d._id, d]));
 
+  const it = JSON.parse(fs.readFileSync(`lang/it/${manifest.id}.${pack.name}.json`, "utf8"));
+  const dotsIn = (name) => name.match(/•/g)?.length ?? 0;
+  for (const f of folders.values()) if (!it.folders?.[f.name]) problems.push(`${pack.name} / folder ${f.name}: no Italian name`);
+
   for (const item of docs.filter(d => d.system)) {
     count++;
     const s = item.system;
@@ -33,6 +37,10 @@ for (const pack of manifest.packs) {
     const text = s.description.replace(/<[^>]+>/g, " ").trim();
 
     if (!text) bad("empty description");
+    const t = it.entries[item.name];
+    if (!t?.name || !t.description) bad("no Italian text");
+    else if (dotsIn(t.name) !== dotsIn(item.name)) bad("different dots in the Italian name");
+    if (s.bane?.replace(/<[^>]+>/g, "").trim() && !t?.bane) bad("no Italian bane");
     if (/^systems\/(?!wod5e\/)/.test(item.img)) bad(`icon from another system: ${item.img}`);
     if (item.img.startsWith("modules/")) {
       const [, id, ...file] = item.img.split("/");

@@ -1,0 +1,374 @@
+{
+  "label": "Vantaggi e Difetti",
+  "mapping": {
+    "description": "system.description"
+  },
+  "folders": {
+    "Retainers": "Seguaci",
+    "Fame": "Fama",
+    "Allies": "Alleati",
+    "Bonding": "Legame",
+    "Resources": "Risorse",
+    "Status": "Status",
+    "Merits": "Pregi",
+    "Herd": "Gregge",
+    "Haven Merits and Flaws": "Pregi e Difetti del Rifugio",
+    "Looks": "Aspetto",
+    "Requires Mask (••)": "Richiede Maschera (••)",
+    "Thin-Blood Flaws": "Difetti dei Sangue debole",
+    "Feeding": "Nutrizione",
+    "Contacts": "Contatti",
+    "Backgrounds": "Background",
+    "Mythic Merits and Flaws": "Pregi e Difetti Mitici",
+    "Linguistics": "Linguista",
+    "Thin-Blood Merits": "Pregi dei Sangue debole",
+    "Substance Use": "Sostanze",
+    "Mawla (or Adversary)": "Mawla (o Avversario)",
+    "Mask": "Maschera",
+    "Haven": "Rifugio",
+    "Influence": "Influenza",
+    "Archaic": "Arcaismo"
+  },
+  "entries": {
+    "Allies (Effectiveness)": {
+      "name": "Alleati (Efficacia)",
+      "description": "<p>• Un mortale Debole, inutile se la situazione si fa violenta.</p><p>•• Un mortale Medio, oppure un gruppo affiatato di mortali Deboli.</p><p>••• Un mortale Dotato, oppure un gruppo pericoloso di mortali Medi, come una banda di strada.</p><p>•••• Un mortale Superiore, un Dotato che può avere capacità soprannaturali, oppure un gruppo ben armato di mortali Dotati.</p>"
+    },
+    "Allies (Reliability)": {
+      "name": "Alleati (Affidabilità)",
+      "description": "<p>Nessun pallino: l'alleato non risponde alle chiamate, ma aiuta se si trova nei paraggi.</p><p>• Quando viene chiamato, si presenta una volta su due.</p><p>•• Quando viene chiamato, arriva entro 1-10 ore (si tira un dado).</p><p>••• Quando viene chiamato, arriva appena può.</p>"
+    },
+    "Contact": {
+      "name": "Contatto",
+      "description": "<p>• Fornisce informazioni specializzate ma comuni, come uno spacciatore d'erba o un venditore d'auto.</p><p>•• Fornisce informazioni riservate e poco comuni, come un piccolo trafficante d'armi o uno psichiatra.</p><p>••• Fornisce informazioni critiche, perfino segreti di stato, come un agente antidroga o un lobbista di alto livello.</p>"
+    },
+    "Fame": {
+      "name": "Fama",
+      "description": "<p>• Lo conosce e lo ammira una ristretta sottocultura.</p><p>•• È una celebrità locale, nota a gran parte della città.</p><p>••• Quasi tutti nel paese ne conoscono almeno il nome.</p><p>•••• Chiunque segua un po' l'attualità o il suo settore sa qualcosa di lui.</p><p>••••• La sua fama è nazionale o mondiale, da stella del cinema o da rockstar degli stadi.</p>"
+    },
+    "Flaw: Dark Secret": {
+      "name": "Difetto: Segreto Oscuro",
+      "description": "<p>Difetto: (•) Il vampiro ha un grosso debito con gente pericolosa o si è reso odioso a tutti. In alternativa, è il coniuge, l'amante o un parente stretto ad avere Infamia ••.</p><p>Difetto: (••) È un Simulante, viola la Masquerade di continuo, è fuggito da una Caccia di Sangue in un'altra città o ha offeso gravemente chi governa il dominio.</p>"
+    },
+    "Flaw: Infamy": {
+      "name": "Difetto: Infamia",
+      "description": "<p>È famoso per qualcosa di orribile. Come minimo, la Difficoltà di quasi tutti i tiri di reazione aumenta del valore del Difetto. Nel caso peggiore, le autorità cercano di ucciderlo o catturarlo ogni volta che si fa vedere.</p>"
+    },
+    "Base Haven": {
+      "name": "Rifugio base",
+      "description": "<p>• Piccolo, ma più sicuro e riservato del normale: un seminterrato, una cripta, un ripostiglio chiuso in un magazzino.</p><p>•• Di buone dimensioni, sicurezza o riservatezza: una casa indipendente, il recinto dei lupi allo zoo, un ramo delle fogne.</p><p>••• Molto grande, sicuro o riservato: una tenuta fuori città, la sede di una banca, una stazione della metro dismessa.</p>"
+    },
+    "Flaw: (•) No Haven": {
+      "name": "Difetto: (•) Nessun Rifugio",
+      "description": "<p>Ogni mattina il vampiro deve darsi da fare, almeno con un tiro semplice, per trovare un posto in cui riposare.</p>"
+    },
+    "Flaw: (••) Obvious Predator": {
+      "name": "Difetto: (••) Predatore Smodato",
+      "description": "<p>Gli umani avvertono d'istinto il pericolo. Il vampiro perde due dadi da ogni riserva di caccia, tranne quelle puramente Fisiche per pedinare, inseguire e uccidere, e un dado dai tiri Sociali per mettere gli umani a proprio agio. Non può mantenere un Gregge.</p>"
+    },
+    "Herd": {
+      "name": "Gregge",
+      "description": "<p>• Da 1 a 3 vene con Risonanza casuale e senza Discrasie. Una volta al mese il vampiro può cambiare la Risonanza di una vittima con un tiro di Persuasione + Intuito (Difficoltà 4).</p><p>•• Da 4 a 7 vene. Metà di loro ha la stessa Risonanza, scelta quando si acquista il Vantaggio.</p><p>••• Da 7 a 15 vene, con due Risonanze scelte ogni settimana.</p><p>•••• Da 16 a 30 vene, con due Risonanze scelte ogni settimana. Gestirle, reclutarne altre e coprire le tracce entra di tanto in tanto nella cronaca.</p><p>••••• Da 31 a 60 vene, con tre Risonanze scelte ogni settimana. A queste dimensioni il Gregge mette alla prova la Masquerade.</p>"
+    },
+    "Flaw: (•) Disliked": {
+      "name": "Difetto: (•) Malvisto",
+      "description": "<p>Il vampiro toglie un dado dai tiri Sociali con qualsiasi gruppo della città, tranne Contatti, Alleati e altri sostenitori dichiarati.</p>"
+    },
+    "Flaw: (••) Despised": {
+      "name": "Difetto: (••) Disprezzato",
+      "description": "<p>Un gruppo o una zona della città vive per ostacolare il vampiro e la sua fazione. Togli due dadi dai tiri per convincere una persona neutrale a sostenerlo politicamente o a fargli un favore. Il Narratore coinvolge questi nemici ogni volta che può.</p>"
+    },
+    "Influence": {
+      "name": "Influenza",
+      "description": "<p>• Ammanicato: viene sempre ascoltato con rispetto.</p><p>•• Influente: la gente vuole fargli dei favori.</p><p>••• Trincerato: fazioni e potenti mortali esitano a opporsi.</p><p>•••• Potente: senza un buon motivo per rifiutare, funzionari e manovalanza obbediscono.</p><p>••••• Dominante: chi sta più in basso cerca di indovinare i suoi desideri e di anticiparli.</p>"
+    },
+    "Flaw: (•) Known Corpse": {
+      "name": "Difetto: (•) Noto Defunto",
+      "description": "<p>Si sa che il vampiro è morto da poco: chi lo incontra reagisce con orrore. Anche ogni ricerca sulla sua identità negli archivi lo segnala come defunto.</p>"
+    },
+    "Flaw: (••) Known Blankbody": {
+      "name": "Difetto: (••) Noto Corponeutro",
+      "description": "<p>Dati biometrici, nome, storia, complici e pseudonimi compaiono negli archivi di più servizi segreti, che lo classificano come possibile terrorista. Un inquisitore sa leggere fra le righe e riconosce un vampiro.</p>"
+    },
+    "Mask": {
+      "name": "Maschera",
+      "description": "<p>• Una buona identità falsa, con conto in banca, carta di credito e certificato di nascita. Supera un controllo a livello regionale.</p><p>•• L'identità supera i controlli della polizia nazionale. Eventuali precedenti militari o nei servizi segreti risultano coperti da segreto.</p>"
+    },
+    "Flaw: Adversary": {
+      "name": "Difetto: Avversario",
+      "description": "<p>Un altro Cainita che vuole il male del vampiro, o più spesso del suo sire o mentore: è l'opposto di Mawla. Il Narratore costruisce le riserve dell'Avversario sul suo Status o su un altro Tratto, non sui pallini del Difetto.</p><p>• Anziano</p><p>•• Primogenito o membro di un Consiglio Rivoluzionario Anarchico</p><p>••• Principe o Barone</p>"
+    },
+    "Mawla": {
+      "name": "Mawla",
+      "description": "<p>Un protettore che dà consigli e qualche spinta politica, ma non combatte al posto del protetto. Se è costretto a esporsi, il vampiro rischia di perdere uno o più pallini. Solo alla creazione del personaggio si possono anche acquistare singoli favori minori da altri Fratelli, a metà del costo del Mawla equivalente (per eccesso).</p><p>• Neonato</p><p>•• Ancilla</p><p>••• Anziano</p><p>•••• Primogenito o membro di un Consiglio Rivoluzionario Anarchico</p><p>••••• Principe o Barone</p>"
+    },
+    "Flaw: (•) Destitute": {
+      "name": "Difetto: (•) Indigente",
+      "description": "<p>Il vampiro non ha denaro e non ha casa.</p>"
+    },
+    "Resources": {
+      "name": "Risorse",
+      "description": "<p>Beni e rendite con cui il vampiro mantiene il proprio tenore di non vita. Vanno specificate l'origine e la forma: possono essere rubate o esaurirsi durante la cronaca. Di rado sono denaro contante, e venderle può richiedere settimane o mesi.</p><p>• Vive di stipendio in stipendio</p><p>•• Tenore di vita della classe media</p><p>••• Benestante</p><p>•••• Ricco</p><p>••••• Ricchissimo</p>"
+    },
+    "Flaw: (•) Stalkers": {
+      "name": "Difetto: (•) Molestatori",
+      "description": "<p>Il vampiro attira persone che si infatuano troppo di lui. Un vecchio seguace ne conserva il ricordo e vuole ritrovarlo; se viene eliminato, presto ne arriva un altro.</p>"
+    },
+    "Retainer": {
+      "name": "Seguace",
+      "description": "<p>• Un seguace mediocre, che obbedisce anche senza Legame di Sangue. Si costruisce come un mortale Debole.</p><p>•• Un ghoul, un domestico, un amante umano o un servo dominato, con una storia alle spalle. Si costruisce come un mortale Medio o come un ghoul senza Vantaggi.</p><p>••• Un seguace capace di agire da solo e di risolvere i problemi minori. Di solito è un ghoul con i tratti di un mortale Dotato, oltre alle capacità soprannaturali.</p>"
+    },
+    "Flaw: (•) Suspect": {
+      "name": "Difetto: (•) Sospetto",
+      "description": "<p>Il vampiro ha tradito un favore, infranto un giuramento o fatto qualcosa di simile. Finché non rimedia, subisce una penalità di due dadi a tutti i tiri Sociali con la fazione offesa.</p>"
+    },
+    "Flaw: (••) Shunned": {
+      "name": "Difetto: (••) Evitato",
+      "description": "<p>La setta lo detesta per un tradimento, uno scontro passato o un torto a un capo locale. I suoi membri, se possono, agiscono contro di lui.</p>"
+    },
+    "Status": {
+      "name": "Status",
+      "description": "<p>• Conosciuto: un neonato presentato come si deve, considerato una promessa.</p><p>•• Rispettato: ha delle responsabilità, come un'ancilla media.</p><p>••• Influente: ha autorità su una parte del gruppo, come un anziano medio.</p><p>•••• Potente: ricopre una carica, per esempio Sceriffo, Arpia o Frusta.</p><p>••••• Luminare: siede al tavolo del potere, come un membro stimato dei Primogeniti.</p>"
+    },
+    "Flaw: (•) Creepy": {
+      "name": "Difetto: (•) Inquietante",
+      "description": "<p>Il rifugio sembra la tana di un assassino e i vicini potrebbero segnalarlo. I tiri Sociali per sedurre o rassicurare ospiti umani subiscono una penalità di due dadi.</p>"
+    },
+    "Flaw: (•) Haunted": {
+      "name": "Difetto: (•) Infestato",
+      "description": "<p>Nel rifugio c'è una presenza o un fenomeno soprannaturale che il vampiro non controlla. Le riserve colpite, usate nel rifugio, perdono almeno un dado per ogni pallino del Difetto. Il Narratore decide gli altri effetti. Chi capisce il fenomeno può sfruttarlo per violare il rifugio.</p>"
+    },
+    "Flaw: (••) Compromised": {
+      "name": "Difetto: (••) Compromesso",
+      "description": "<p>Il rifugio ha già subito un'irruzione e con ogni probabilità è su qualche lista. Chi cerca di entrarvi o di sorvegliarlo aggiunge due dadi alla riserva.</p>"
+    },
+    "• Cell": {
+      "name": "• Cella",
+      "description": "<p>Il rifugio ha un locale chiuso per due prigionieri, con Difficoltà base 5 per evadere. Ogni pallino in più raddoppia i posti (massimo 32, solo nei rifugi molto grandi) oppure aumenta di 1 la Difficoltà. Non disponibile nei rifugi piccoli.</p>"
+    },
+    "• Hidden Armory": {
+      "name": "• Arsenale Nascosto",
+      "description": "<p>Ogni pallino aggiunge alle scorte una pistola e un'arma da fuoco lunga, con munizioni. Sono nascoste bene quanto il giaciglio del vampiro.</p>"
+    },
+    "• Laboratory": {
+      "name": "• Laboratorio",
+      "description": "<p>Ogni pallino aggiunge un dado ai tiri di una specialità di Scienze o Tecnologia, oppure alle riserve di Alchimia dei Sangue debole che usano il metodo Fixatio. Non disponibile nei rifugi piccoli.</p>"
+    },
+    "• Library": {
+      "name": "• Biblioteca",
+      "description": "<p>Ogni pallino aggiunge un dado ai tiri di ricerca per una specialità di Accademiche, Investigare o Occulto. Nei rifugi piccoli il massimo è un pallino.</p>"
+    },
+    "• Location": {
+      "name": "• Ubicazione",
+      "description": "<p>Il rifugio si trova in una zona esclusiva o strategica. Aggiungi due dadi ai tiri pertinenti (o +2 alla Difficoltà degli avversari) legati alla Chasse oppure al valore base del Rifugio, a scelta. Se nessuno dei due casi è adatto, concorda con il Narratore quando si applica il bonus.</p>"
+    },
+    "• Luxury": {
+      "name": "• Lusso",
+      "description": "<p>Arredi e oggetti costosi danno due dadi ai tiri Sociali con gli ospiti mortali nel rifugio. Senza almeno Risorse •••, tutto questo ha un'origine illegale.</p>"
+    },
+    "• Postern": {
+      "name": "• Posterla",
+      "description": "<p>Un'uscita secondaria o un passaggio segreto. Ogni pallino aggiunge un dado alle riserve per evitare o seminare chi sorveglia i dintorni del rifugio.</p>"
+    },
+    "• Security System": {
+      "name": "• Sistema di Sicurezza",
+      "description": "<p>Ogni pallino aggiunge un dado alla riserva per impedire un'intrusione nel rifugio o per accorgersene.</p>"
+    },
+    "• Surgery": {
+      "name": "• Sala Operatoria",
+      "description": "<p>Una stanza attrezzata per operare. Aggiungi due dadi alle riserve pertinenti, di solito Medicina, per i tiri fatti nel rifugio. Non disponibile nei rifugi piccoli.</p>"
+    },
+    "• Warding": {
+      "name": "• Protezione",
+      "description": "<p>Una barriera magica respinge le forze soprannaturali ma lascia passare il vampiro, anche se forse non sa disattivarla. Ogni pallino aggiunge un dado per resistere alla divinazione e alle altre intrusioni concordate con il Narratore, che può richiedere Occulto 3 o Stregoneria del Sangue per l'acquisto.</p>"
+    },
+    "• Watchmen": {
+      "name": "• Guardiani",
+      "description": "<p>Guardie private o criminali sorvegliano il rifugio. Ogni pallino fornisce quattro guardie di livello Medio e un capo Dotato. Attenzione ai luoghi in cui darebbero nell'occhio.</p>"
+    },
+    "• Cobbler": {
+      "name": "• Falsario",
+      "description": "<p>Il vampiro sa creare Maschere o procurarsele. Crearne una richiede tre giorni per pallino e può lasciare tracce in rete. Procurarsela richiede un giorno per pallino e ha un prezzo, deciso dal Narratore o dal margine di un tiro Sociale.</p>"
+    },
+    "• Zeroed": {
+      "name": "• Azzerato",
+      "description": "<p>Qualcuno in alto ha cancellato i dati reali del vampiro. Ufficialmente non esiste.</p>"
+    },
+    "Flaw: (•) Living in the Past": {
+      "name": "Difetto: (•) Legato al Passato",
+      "description": "<p>Solo per ancillae o vampiri più vecchi.</p><p>Il vampiro conserva una o più Convinzioni di un'altra epoca. Sostengono la sua Umanità, ma i tiri Sociali che le coinvolgono perdono un dado, tranne con vampiri della sua età o più vecchi.</p>"
+    },
+    "Flaw: (••) Archaic": {
+      "name": "Difetto: (••) Arcaico",
+      "description": "<p>Solo per ancillae o vampiri più vecchi.</p><p>Il vampiro non si è adattato al presente. Non sa usare computer e cellulari e la sua Tecnologia resta sempre a 0. Il Narratore può togliere un dado da altre riserve legate a tecnologie molto recenti.</p>"
+    },
+    "Flaw: (•) Bond Junkie": {
+      "name": "Difetto: (•) Tossico del Sangue",
+      "description": "<p>Togli un dado dalle riserve per agire contro un Legame di Sangue già formato.</p>"
+    },
+    "Flaw: (•) Long Bond": {
+      "name": "Difetto: (•) Legame Prolungato",
+      "description": "<p>I Legami di Sangue subiti si indeboliscono più lentamente: perdono un livello di forza ogni tre mesi senza rinnovo.</p>"
+    },
+    "Flaw: (••) Bondslave": {
+      "name": "Difetto: (••) Schiavo del Legame",
+      "description": "<p>Basta un solo sorso di vitae, non tre, per subire un Legame di Sangue. All'inizio il vampiro è legato al proprio sire, oppure concorda con il Narratore come quel primo legame si sia spezzato.</p>"
+    },
+    "• Bond Resistance": {
+      "name": "• Resistenza al Legame",
+      "description": "<p>Ogni pallino (massimo tre) aggiunge un dado alle riserve per resistere a un Legame di Sangue.</p>"
+    },
+    "•• Short Bond": {
+      "name": "•• Legame Breve",
+      "description": "<p>I Legami di Sangue subiti si indeboliscono più in fretta: senza rinnovo perdono un livello di forza a ogni luna piena e a ogni luna nuova, cioè due al mese.</p>"
+    },
+    "••••• Unbondable": {
+      "name": "••••• Invincolabile",
+      "description": "<p>Il vampiro non può subire Legami di Sangue.</p>"
+    },
+    "Flaw: (•) Methuselah’s Thirst": {
+      "name": "Difetto: (•) Sete del Matusalemme",
+      "description": "<p>Solo il sangue di creature soprannaturali può placare del tutto la Fame. Altrimenti resta sempre almeno a 1, o più in alto se lo impone la Potenza del Sangue.</p>"
+    },
+    "Flaw: (•) Prey Exclusion": {
+      "name": "Difetto: (•) Esclusione di Preda",
+      "description": "<p>Il vampiro rifiuta di cacciare una certa categoria di prede. Se se ne nutre, riceve Macchie come se avesse violato un Precetto della cronaca. A discrezione del Narratore ne riceve anche se assiste senza intervenire mentre lo fa un altro Fratello. Per i Ventrue è un limite in più, oltre a quello del clan.</p>"
+    },
+    "Flaw: (••) Organovore": {
+      "name": "Difetto: (••) Organofago",
+      "description": "<p>Il vampiro placa la Fame soltanto mangiando carne e organi umani ricchi di sangue. Solo il cuore può trasmettere una Risonanza.</p>"
+    },
+    "Flaw: (••) Vegan": {
+      "name": "Difetto: (••) Vegano",
+      "description": "<p>Il vampiro si nutre solo di sangue animale e deve spendere due punti Volontà per bere sangue umano. Vietato ai Ventrue.</p>"
+    },
+    "• Bloodhound": {
+      "name": "• Segugio Ematico",
+      "description": "<p>Il vampiro riconosce dall'odore la Risonanza di un umano, purché sia abbastanza vicino. Tiro di Fermezza + Allerta (Difficoltà 3), più difficile con distanza o profumi, più facile con un contatto ravvicinato.</p>"
+    },
+    "••• Iron Gullet": {
+      "name": "••• Stomaco di Ferro",
+      "description": "<p>Il vampiro può nutrirsi di sangue freddo, guasto o plasma frazionato, che non danno alcuna Risonanza. Vietato ai Ventrue.</p>"
+    },
+    "Flaw: (••) Illiterate": {
+      "name": "Difetto: (••) Analfabeta",
+      "description": "<p>Il vampiro non sa leggere né scrivere. Accademiche e Scienze non possono superare 1, né avere specialità basate su conoscenze moderne.</p>"
+    },
+    "Linguistics": {
+      "name": "Linguista",
+      "description": "<p>Ogni personaggio conosce bene la propria lingua madre e quella dominante nell'ambientazione. Ogni pallino aggiunge una lingua che sa parlare, leggere e scrivere. Documenti antichi e dialetti insoliti possono aumentare la Difficoltà dei tiri di Accademiche o Occulto.</p>"
+    },
+    "Flaw: (•) Ugly": {
+      "name": "Difetto: (•) Brutto",
+      "description": "<p>Togli un dado da tutte le riserve Sociali pertinenti.</p>"
+    },
+    "Flaw: (••) Repulsive": {
+      "name": "Difetto: (••) Ripugnante",
+      "description": "<p>Togli due dadi da tutte le riserve Sociali pertinenti.</p>"
+    },
+    "•• Beautiful": {
+      "name": "•• Attraente",
+      "description": "<p>Aggiungi un dado a tutte le riserve Sociali pertinenti.</p>"
+    },
+    "•••• Stunning": {
+      "name": "•••• Strepitoso",
+      "description": "<p>Aggiungi due dadi a tutte le riserve Sociali pertinenti.</p>"
+    },
+    "Flaw: (•) Folkloric Bane": {
+      "name": "Difetto: (•) Flagello Folcloristico",
+      "description": "<p>Un elemento del folclore infligge al vampiro danni Aggravati. Esempi:</p><p>◻ Luce ultravioletta (danni come la luce diretta del sole)</p><p>◻ Argento o armi argentate (danni dell'arma; il semplice contatto infligge 1 danno Aggravato)</p><p>◻ Acqua santa (danni come il fuoco)</p>"
+    },
+    "Flaw: (•) Folkloric Block": {
+      "name": "Difetto: (•) Barriera Folcloristica",
+      "description": "<p>Davanti alla barriera il vampiro deve arretrare o spendere un punto Volontà per superarla. Ogni barriera conta come un Difetto separato da un punto. Esempi:</p><p>◻ Simboli sacri mostrati da un credente, anche senza Vera Fede</p><p>◻ Acqua corrente visibile da attraversare</p><p>◻ La soglia di una casa, senza invito del proprietario</p><p>◻ Un animale bianco</p><p>◻ Aglio</p><p>◻ Rose selvatiche</p><p>◻ Semi sparsi che non ha contato</p>"
+    },
+    "Flaw: (•) Stigmata": {
+      "name": "Difetto: (•) Stigmate",
+      "description": "<p>Quando la Fame arriva a 4, il vampiro sanguina da mani, piedi e fronte. Attira l'attenzione, lascia tracce e può penalizzare alcune riserve a discrezione del Narratore.</p>"
+    },
+    "Flaw: (••) Stake Bait": {
+      "name": "Difetto: (••) Esca per Paletti",
+      "description": "<p>Se un paletto gli trafigge il cuore, il vampiro subisce la Morte Ultima e non entra in torpore.</p>"
+    },
+    "•• Eat food": {
+      "name": "•• Mangiare Cibo",
+      "description": "<p>Il vampiro può mangiare senza sforzo e perfino con gusto. Il cibo non lo nutre e va espulso prima del riposo diurno.</p>"
+    },
+    "Flaw: (•) Addiction": {
+      "name": "Difetto: (•) Dipendenza",
+      "description": "<p>Se nell'ultima scena non ha assunto la sostanza scelta, il vampiro perde un dado da tutte le riserve, tranne quelle per procurarsela subito.</p>"
+    },
+    "Flaw: (••) Hopeless Addiction": {
+      "name": "Difetto: (••) Assuefazione Incurabile",
+      "description": "<p>Se nell'ultima scena non ha assunto la sostanza scelta, il vampiro perde due dadi da tutte le riserve, tranne quelle per procurarsela subito.</p>"
+    },
+    "• High Functioning Addict": {
+      "name": "• Dipendenza ad Alta Funzionalità",
+      "description": "<p>Se l'ultima persona da cui si è nutrito era sotto l'effetto della sostanza scelta, il vampiro aggiunge un dado a una categoria di riserve, decisa al momento dell'acquisto.</p>"
+    },
+    "Baby Teeth": {
+      "name": "Denti da Latte",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Le zanne mancano o non servono a nutrirsi. Il personaggio deve ferire le vittime o prelevare il sangue con una siringa.</p>"
+    },
+    "Bestial Temper": {
+      "name": "Indole Bestiale",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>La Bestia è forte come in un vampiro completo: il personaggio tira per resistere alla frenesia con le regole normali.</p>"
+    },
+    "Branded by the Camarilla": {
+      "name": "Marchiato dalla Camarilla",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>La Camarilla ha impresso sul personaggio un marchio che non guarisce e lo tiene d'occhio, in attesa di un passo falso. Il Difetto è compatibile con Contatto nella Camarilla.</p>"
+    },
+    "Clan Curse": {
+      "name": "Maledizione di Clan",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Il personaggio subisce la Debolezza di un clan, con Gravità 1. Quelle di Brujah e Gangrel richiedono il Difetto Indole Bestiale, quella dei Tremere il Pregio Sangue Concatenato.</p>"
+    },
+    "Dead Flesh": {
+      "name": "Carne Morta",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>La carne si decompone di continuo. Qualsiasi visita medica rivela che il personaggio è morto, e i tiri Sociali faccia a faccia con i mortali perdono un dado. Incompatibile con Sembianza Vitale.</p>"
+    },
+    "Mortal Frailty": {
+      "name": "Fragilità Mortale",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Il personaggio non può usare il Risveglio del Sangue per guarire: guarisce come un mortale. Incompatibile con Resilienza Vampirica.</p>"
+    },
+    "Shunned by the Anarchs": {
+      "name": "Ostracismo Anarchico",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Gli Anarchici della zona conoscono il personaggio e lo respingono; piuttosto che ascoltarlo, lo consegnerebbero alla Camarilla. Incompatibile con Compagni Anarchici.</p>"
+    },
+    "Vitae Dependency": {
+      "name": "Dipendenza dalla Vitae",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Ogni settimana il personaggio deve placare almeno 1 Fame con sangue di vampiro. Se non lo fa, non può acquisire né usare Discipline, compresa l'Alchimia dei Sangue debole, finché non torna a berne.</p>"
+    },
+    "Anarch Comrade": {
+      "name": "Compagni Anarchici",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Una coterie anarchica tollera il personaggio o gli si è affezionata. Nel complesso vale come un Mawla anarchico da un pallino, finché lui non si allontana dalla linea del gruppo. Va sulla Mappa Relazionale.</p>"
+    },
+    "Camarilla Contact": {
+      "name": "Contatto nella Camarilla",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Un reclutatore ha promesso al personaggio un posto nella Camarilla in cambio di informazioni e servizi. Vale come un Mawla della Camarilla da un pallino, che però lo tratta male. Va sulla Mappa Relazionale.</p>"
+    },
+    "Catenating Blood": {
+      "name": "Sangue Concatenato",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Il personaggio può creare Legami di Sangue e Abbracciare come un vampiro normale. La sua progenie sarà sempre di Sangue debole.</p>"
+    },
+    "Day Drinker": {
+      "name": "Bevitore Diurno",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>La luce del sole non infligge danni, ma dimezza la Salute (per eccesso) e sospende tutte le capacità vampiriche, Discipline comprese. Fame e bisogno di dormire restano. Se la Salute scende sotto i danni già subiti, il personaggio è Menomato o in torpore, secondo il tipo di danno, finché resta al sole.</p>"
+    },
+    "Discipline Affinity": {
+      "name": "Affinità in una Disciplina",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Alla creazione il personaggio sceglie una Disciplina: ne riceve un pallino e può acquistarne altri con l'esperienza, al costo di una Disciplina fuori dal clan. Il sangue con la Risonanza corrispondente non gli dà pallini aggiuntivi, nemmeno temporanei.</p>"
+    },
+    "Lifelike": {
+      "name": "Sembianza Vitale",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Il personaggio ha battito cardiaco, può mangiare e avere rapporti sessuali come un mortale. Di notte solo gli esami medici più avanzati rivelano qualcosa di strano.</p>"
+    },
+    "Thin-blood Alchemist": {
+      "name": "Alchimista Sangue debole",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Il personaggio riceve un pallino e una formula di Alchimia dei Sangue debole. Altri pallini e formule si acquistano con l'esperienza.</p>"
+    },
+    "Vampiric Resilience": {
+      "name": "Resilienza Vampirica",
+      "description": "<p>Pregi e Difetti riservati ai Sangue debole. Non hanno un valore in pallini: ogni Difetto bilancia un Pregio e viceversa, e non contano nel massimo di pallini di Vantaggi e Difetti.</p><p>Il personaggio subisce i danni come un vampiro normale: colpi da taglio e da punta infliggono danni Superficiali.</p>"
+    }
+  }
+}

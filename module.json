@@ -17,8 +17,19 @@
           "verified": "5.3.29"
         }
       }
+    ],
+    "recommends": [
+      {
+        "id": "babele",
+        "type": "module",
+        "manifest": "https://gitlab.com/riccisi/foundryvtt-babele/-/raw/master/module/module.json",
+        "reason": "Shows the compendiums in Italian"
+      }
     ]
   },
+  "esmodules": [
+    "scripts/babele.js"
+  ],
   "packs": [
     {
       "name": "clans",
