@@ -40,7 +40,7 @@
   --vtm-red: #c41e3a;
   --vtm-red-dim: #8b1528;
   --vtm-red-glow: rgba(196, 30, 58, 0.4);
-  --vtm-red-text: #e0465c; /* V20 uses --vtm-red here, too dark to read at this size */
+  --vtm-red-text: #f07080; /* V20 uses --vtm-red here, too dark to read at this size */
   --vtm-gold: #c9a959;
   --vtm-text: #ddd;
   --vtm-text-bright: #f0ece4;

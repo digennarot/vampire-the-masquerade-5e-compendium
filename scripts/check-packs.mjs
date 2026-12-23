@@ -11,10 +11,15 @@ const manifest = JSON.parse(fs.readFileSync("module.json", "utf8"));
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "packs-"));
 const problems = [];
 if (!manifest.download.includes(`/${manifest.version}/`)) problems.push(`module.json: download link is not for version ${manifest.version}`);
+for (const file of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
+  if (!fs.existsSync(file)) problems.push(`module.json: missing file ${file}`);
+}
 
 const DISCIPLINES = { "Blood Sorcery": "sorcery", "Thin-Blood Alchemy": "alchemy" };
 // Their text gives a pool that only applies in some situations, so none is set.
 const SITUATIONAL_POOL = ["Enduring Beasts", "Impostor's Guise"];
+// Their text gives no plain cost. The system asks for this many Rouse Checks on every roll.
+const SPECIAL_COST = { "Bond Famulus": 0, "Premonition": 1, "Vanish": 0 };
 // Italian texts must give the same cost and dice pool as the item.
 const IT_COST = { one: /^(da )?una /, two: /^due /, free: /^gratuito/, "no additional": /^nessun costo/ };
 const IT_POOL = {
@@ -72,8 +77,11 @@ for (const pack of manifest.packs) {
       if (s.discipline !== (DISCIPLINES[discipline?.name] ?? discipline?.name.toLowerCase())) bad(`${s.discipline} in folder ${discipline?.name}`);
 
       const cost = text.match(/Cost\s*:\s*(One|Two|Free(?! or)|No additional)/i)?.[1].toLowerCase();
-      const expected = { one: 1, two: 2 }[cost] ?? 0;
-      if (cost && (s.cost ?? 0) !== expected) bad(`text says cost "${cost}", cost is ${s.cost}`);
+      const special = SPECIAL_COST[item.name];
+      const expected = special ?? { one: 1, two: 2 }[cost] ?? 0;
+      if (cost || special !== undefined) {
+        if ((s.cost ?? 0) !== expected) bad(`cost should be ${expected}, is ${s.cost}`);
+      } else if (/Cost\s*:/i.test(text)) bad("cannot read the cost in the text");
       const itCost = t?.description?.match(/Costo[^:<]*: ([^<]*)/)?.[1];
       if (cost && !IT_COST[cost].test(itCost)) bad(`cost is "${cost}", Italian text says "${itCost}"`);
 
