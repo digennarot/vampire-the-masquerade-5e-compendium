@@ -4,7 +4,7 @@ A compendium of player options from the corebook of Vampire the Masquerade 5th e
 
 Requires Foundry VTT v14 and the World of Darkness 5e system (`wod5e`).
 
-Italian: with the [Babele](https://foundryvtt.com/packages/babele) module active and Foundry set to Italian, names, folders and rules appear in Italian. The flavor text is shortened. Without Babele the compendiums stay in English.
+Italian: with the [Babele](https://foundryvtt.com/packages/babele) module active and Foundry set to Italian, names, folders and rules appear in Italian. The flavor text is shortened. Players see the Gamemaster's language, so the Gamemaster must also use Italian. Without Babele the compendiums stay in English.
 
 Install: in Foundry, open Add-on Modules > Install Module and paste this manifest URL:
 
@@ -15,6 +15,8 @@ Upgrading from 1.x: the original module checks a different address for updates, 
 This is a fork of [Clownf1sh's original module](https://github.com/Clownf1sh/vampire-the-masquerade-5e-compendium), updated for Foundry v14.
 
 Check the pack data after an edit: `npm install --no-save classic-level && node scripts/check-packs.mjs`
+
+Build the release zip from the last commit: `git -c core.autocrlf=false archive --format=zip -o module.zip HEAD`
 
 Dark Pack
 
@@ -32,7 +34,7 @@ Un compendio con le opzioni per i giocatori tratte dal manuale base di Vampiri: 
 
 Richiede Foundry VTT v14 e il sistema World of Darkness 5e (`wod5e`).
 
-Per leggere i compendi in italiano serve anche il modulo [Babele](https://foundryvtt.com/packages/babele): attivalo nel tuo mondo e imposta Foundry in italiano. Nomi, cartelle e regole usano i termini del manuale italiano, mentre le descrizioni sono riassunti scritti per questo modulo. Senza Babele i testi restano in inglese.
+Per leggere i compendi in italiano serve anche il modulo [Babele](https://foundryvtt.com/packages/babele): attivalo nel tuo mondo e imposta Foundry in italiano. Nomi, cartelle e regole usano i termini del manuale italiano, mentre le descrizioni sono riassunti scritti per questo modulo. I giocatori vedono la lingua del Gamemaster, quindi anche lui deve usare Foundry in italiano. Senza Babele i testi restano in inglese.
 
 Per installarlo, in Foundry apri Add-on Modules > Install Module e incolla l'indirizzo del manifest:
 
@@ -43,6 +45,8 @@ Se hai la versione 1.x, Foundry non ti proporrà l'aggiornamento, perché il mod
 Questo modulo è un fork del [modulo originale di Clownf1sh](https://github.com/Clownf1sh/vampire-the-masquerade-5e-compendium), aggiornato per Foundry v14.
 
 Per controllare i dati dei compendi dopo una modifica: `npm install --no-save classic-level && node scripts/check-packs.mjs`
+
+Per creare lo zip di una nuova versione dall'ultimo commit: `git -c core.autocrlf=false archive --format=zip -o module.zip HEAD`
 
 ### Dark Pack
 

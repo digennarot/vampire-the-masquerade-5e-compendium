@@ -15,6 +15,13 @@ if (!manifest.download.includes(`/${manifest.version}/`)) problems.push(`module.
 const DISCIPLINES = { "Blood Sorcery": "sorcery", "Thin-Blood Alchemy": "alchemy" };
 // Their text gives a pool that only applies in some situations, so none is set.
 const SITUATIONAL_POOL = ["Enduring Beasts", "Impostor's Guise"];
+// Italian texts must give the same cost and dice pool as the item.
+const IT_COST = { one: /^(da )?una /, two: /^due /, free: /^gratuito/, "no additional": /^nessun costo/ };
+const IT_POOL = {
+  strength: "Forza", dexterity: "Destrezza", charisma: "Carisma", manipulation: "Persuasione", intelligence: "Intelligenza", wits: "Prontezza", resolve: "Fermezza",
+  athletics: "Atletica", survival: "Sopravvivenza", animalken: "Affinità Animale",
+  animalism: "Animalità", auspex: "Auspex", dominate: "Dominazione", obfuscate: "Oscurazione", potence: "Potenza", presence: "Ascendente", sorcery: "Stregoneria del Sangue", alchemy: "Alchimia",
+};
 const ids = new Map();
 let count = 0;
 
@@ -55,6 +62,7 @@ for (const pack of manifest.packs) {
     const dots = item.name.match(/•/g)?.length;
     if (dots && dots !== s.points) bad(`${dots} dots in the name, ${s.points} points`);
 
+    if (item.name.startsWith("Flaw:") && s.featuretype !== "flaw") bad(`is a flaw, type is ${s.featuretype}`);
     if (item.name.startsWith("Blood Potency") && item.type !== "feature") bad(`type is ${item.type}, adding it would replace the Resonance`);
 
     if (item.type === "power") {
@@ -66,6 +74,8 @@ for (const pack of manifest.packs) {
       const cost = text.match(/Cost\s*:\s*(One|Two|Free(?! or)|No additional)/i)?.[1].toLowerCase();
       const expected = { one: 1, two: 2 }[cost] ?? 0;
       if (cost && (s.cost ?? 0) !== expected) bad(`text says cost "${cost}", cost is ${s.cost}`);
+      const itCost = t?.description?.match(/Costo[^:<]*: ([^<]*)/)?.[1];
+      if (cost && !IT_COST[cost].test(itCost)) bad(`cost is "${cost}", Italian text says "${itCost}"`);
 
       const pool = Object.values(s.dicepool ?? {}).map(d => d.path);
       if (s.discipline === "rituals") {
@@ -73,7 +83,12 @@ for (const pack of manifest.packs) {
       } else {
         const own = text.match(/Dice Pools?\s*:([^■]*)/i)?.[1].split(/\bvs\b/i)[0].toLowerCase().replace(/[^a-z]/g, "");
         if (own && !pool.length && !SITUATIONAL_POOL.includes(item.name)) bad("text gives a dice pool, none is set");
-        for (const p of pool) if (!own?.includes(p.split(".")[1])) bad(`${p} is not in the text's dice pool`);
+        const itPool = t?.description?.match(/Riserve di dadi: ([^<]*)/)?.[1].split(" contro ")[0] ?? "";
+        for (const p of pool) {
+          const key = p.split(".")[1];
+          if (!own?.includes(key)) bad(`${p} is not in the text's dice pool`);
+          if (!itPool.includes(IT_POOL[key])) bad(`${p} is not in the Italian dice pool "${itPool}"`);
+        }
       }
     }
   }
